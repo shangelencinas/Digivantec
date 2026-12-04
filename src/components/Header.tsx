@@ -66,7 +66,7 @@ export const Header: React.FC = () => {
           <img
             src={assetUrl('/assets/aistudio/DIGIVANTEC_LOGO_0ca5f084.png')}
             alt="DIGIVANTEC"
-            className="h-8 w-auto object-contain"
+            className="h-[51px] w-auto object-contain"
             referrerPolicy="no-referrer"
           />
         </a>
