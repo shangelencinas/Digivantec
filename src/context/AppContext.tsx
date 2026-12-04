@@ -1,6 +1,13 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
 import type { Language, ServiceId } from '../lib/pricing';
-import { buildPath, parsePath, type ParsedRoute, type RouteKey } from '../lib/routes';
+import {
+  buildRoutePath,
+  getCurrentRoutePath,
+  isStaticHashMode,
+  parsePath,
+  type ParsedRoute,
+  type RouteKey,
+} from '../lib/routes';
 
 export interface PublicSiteConfig {
   whatsappNumber: string;
@@ -65,7 +72,7 @@ function captureUtm(): Record<string, string> {
 }
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [route, setRoute] = useState<ParsedRoute>(() => parsePath(window.location.pathname));
+  const [route, setRoute] = useState<ParsedRoute>(() => parsePath(getCurrentRoutePath()));
   const [config, setConfig] = useState<PublicSiteConfig>(DEFAULT_CONFIG);
   const [utm] = useState<Record<string, string>>(() => captureUtm());
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
@@ -108,11 +115,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, []);
 
   useEffect(() => {
-    const onPopState = () => {
-      setRoute(parsePath(window.location.pathname));
+    const onRouteChange = () => {
+      setRoute(parsePath(getCurrentRoutePath()));
     };
-    window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener('popstate', onRouteChange);
+    window.addEventListener('hashchange', onRouteChange);
+    return () => {
+      window.removeEventListener('popstate', onRouteChange);
+      window.removeEventListener('hashchange', onRouteChange);
+    };
   }, []);
 
   const trackEvent = useCallback((eventName: string, payload?: Record<string, unknown>) => {
@@ -124,10 +135,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const navigate = useCallback(
     (key: RouteKey, params?: { serviceId?: ServiceId; articleSlug?: string }, hash?: string) => {
-      const targetPath = buildPath(lang, key, params);
-      const nextUrl = hash ? `${targetPath}#${hash}` : targetPath;
-      if (window.location.pathname + window.location.hash !== nextUrl) {
-        window.history.pushState({}, '', nextUrl);
+      const targetPath = buildRoutePath(lang, key, params);
+      if (isStaticHashMode()) {
+        if (window.location.hash !== `#${targetPath}`) {
+          window.location.hash = targetPath;
+        }
+      } else {
+        const nextUrl = hash ? `${targetPath}#${hash}` : targetPath;
+        if (window.location.pathname + window.location.hash !== nextUrl) {
+          window.history.pushState({}, '', nextUrl);
+        }
       }
       setRoute(parsePath(targetPath));
       if (hash) {
@@ -145,11 +162,15 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const toggleLanguage = useCallback(
     (nextLang: Language) => {
       if (nextLang === lang) return;
-      const equivalentPath = buildPath(nextLang, route.key, {
+      const equivalentPath = buildRoutePath(nextLang, route.key, {
         serviceId: route.serviceId,
         articleSlug: route.articleSlug,
       });
-      window.history.pushState({}, '', equivalentPath);
+      if (isStaticHashMode()) {
+        window.location.hash = equivalentPath;
+      } else {
+        window.history.pushState({}, '', equivalentPath);
+      }
       setRoute(parsePath(equivalentPath));
       try {
         localStorage.setItem('digivantec_lang', nextLang);

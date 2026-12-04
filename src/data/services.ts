@@ -1,4 +1,5 @@
 import type { ServiceId } from '../lib/pricing';
+import { assetUrl } from '../lib/assets';
 
 export interface QuestionFieldOption {
   value: string;
@@ -178,7 +179,7 @@ export const SERVICES: ServiceDefinition[] = [
       'Si tu sitio web tarda más en cargar que yo en levantarme de una siesta, tenemos algo que revisar.',
     mangoTipEn:
       'If your website takes longer to load than I take to wake up from a nap, we have work to do.',
-    mangoImage: '/assets/mango/mango-laptop.png',
+    mangoImage: assetUrl('/assets/mango/mango-laptop.png'),
     salimaSlotId: 'salima-web-ecommerce',
     questions: [
       {
@@ -454,7 +455,7 @@ export const SERVICES: ServiceDefinition[] = [
       'Conseguir prospectos y no darles seguimiento es como comprar croquetas y olvidar dónde las guardaste.',
     mangoTipEn:
       'Generating leads without following up is like buying premium treats and forgetting where you hid them.',
-    mangoImage: '/assets/mango/mango-curious.png',
+    mangoImage: assetUrl('/assets/mango/mango-curious.png'),
     salimaSlotId: 'salima-sales-funnels',
     questions: [
       {
@@ -687,7 +688,7 @@ export const SERVICES: ServiceDefinition[] = [
       'Más likes no siempre significan más ventas. Revisemos qué sucede después del clic.',
     mangoTipEn:
       'More likes do not automatically mean more revenue. Let us examine what happens after the click.',
-    mangoImage: '/assets/mango/mango-growth.png',
+    mangoImage: assetUrl('/assets/mango/mango-growth.png'),
     salimaSlotId: 'salima-digital-marketing',
     questions: [
       {
@@ -868,7 +869,7 @@ export const SERVICES: ServiceDefinition[] = [
       'Antes de gastar más, quizá convenga descubrir por qué no está funcionando lo que ya haces.',
     mangoTipEn:
       'Before spending more, it helps to understand why your current efforts are underperforming.',
-    mangoImage: '/assets/mango/mango-thinking.png',
+    mangoImage: assetUrl('/assets/mango/mango-thinking.png'),
     salimaSlotId: 'salima-strategy-consulting',
     questions: [
       {
@@ -1024,7 +1025,7 @@ export const SERVICES: ServiceDefinition[] = [
       'Una buena estrategia también necesita un equipo que sepa ejecutarla.',
     mangoTipEn:
       'Even the sharpest strategy needs an internal team trained to execute it.',
-    mangoImage: '/assets/mango/mango-headphones.png',
+    mangoImage: assetUrl('/assets/mango/mango-headphones.png'),
     salimaSlotId: 'salima-training-teams',
     questions: [
       {
@@ -1217,7 +1218,7 @@ export const SERVICES: ServiceDefinition[] = [
       'El networking no consiste en coleccionar tarjetas, sino en construir relaciones.',
     mangoTipEn:
       'True networking is not about collecting business cards—it is about building trust and real relationships.',
-    mangoImage: '/assets/mango/mango-consulting.png',
+    mangoImage: assetUrl('/assets/mango/mango-consulting.png'),
     salimaSlotId: 'salima-events-networking',
     questions: [
       {
@@ -1394,7 +1395,7 @@ export const SERVICES: ServiceDefinition[] = [
       'No todo se resuelve con una campaña de Facebook. A veces hay que salir de la oficina.',
     mangoTipEn:
       'Not every business problem can be solved with a social ad. Sometimes you have to step outside the office.',
-    mangoImage: '/assets/mango/mango-cape.png',
+    mangoImage: assetUrl('/assets/mango/mango-cape.png'),
     salimaSlotId: 'salima-traditional-marketing',
     questions: [
       {

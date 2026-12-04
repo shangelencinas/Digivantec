@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { SERVICE_COMPARATOR_ROLES } from '../data/content';
+import { assetUrl } from '../lib/assets';
 
 const ICONS = [
   Compass,
@@ -45,7 +46,7 @@ export const ServiceComparator: React.FC = () => {
           </div>
           <div className="lg:col-span-4 flex items-center gap-4 bg-[#F7F7F8] border border-neutral-200 rounded-lg p-4">
             <img
-              src="/assets/mango/mango-books.png"
+              src={assetUrl('/assets/mango/mango-books.png')}
               alt="Mango explicando la función de cada servicio"
               className="w-20 h-20 rounded object-cover border border-neutral-200 shrink-0"
               referrerPolicy="no-referrer"

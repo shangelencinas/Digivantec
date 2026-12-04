@@ -1,13 +1,14 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
+import { assetUrl } from '../lib/assets';
 
 const MANGO_EXPRESSIONS = [
-  { img: '/assets/mango/mango-expr-neutral.png', es: 'Atento', en: 'Attentive' },
-  { img: '/assets/mango/mango-expr-wink.png', es: 'Cómplice', en: 'Approachable' },
-  { img: '/assets/mango/mango-expr-hungry.png', es: 'Curioso', en: 'Curious' },
-  { img: '/assets/mango/mango-expr-laugh.png', es: 'Celebrando', en: 'Celebrating' },
-  { img: '/assets/mango/mango-expr-surprised.png', es: 'Sorprendido', en: 'Surprised' },
-  { img: '/assets/mango/mango-expr-cool.png', es: 'Estratégico', en: 'Strategic' },
+  { img: assetUrl('/assets/mango/mango-expr-neutral.png'), es: 'Atento', en: 'Attentive' },
+  { img: assetUrl('/assets/mango/mango-expr-wink.png'), es: 'Cómplice', en: 'Approachable' },
+  { img: assetUrl('/assets/mango/mango-expr-hungry.png'), es: 'Curioso', en: 'Curious' },
+  { img: assetUrl('/assets/mango/mango-expr-laugh.png'), es: 'Celebrando', en: 'Celebrating' },
+  { img: assetUrl('/assets/mango/mango-expr-surprised.png'), es: 'Sorprendido', en: 'Surprised' },
+  { img: assetUrl('/assets/mango/mango-expr-cool.png'), es: 'Estratégico', en: 'Strategic' },
 ];
 
 export const AboutPage: React.FC = () => {
@@ -61,7 +62,7 @@ export const AboutPage: React.FC = () => {
 
           <div className="lg:col-span-5 bg-[#F7F7F8] border border-neutral-200 rounded-lg p-5">
             <img
-              src="/assets/aistudio/Retrato_corporativo_con_rizos_y_magenta_ebe01769.png"
+              src={assetUrl('/assets/aistudio/Retrato_corporativo_con_rizos_y_magenta_ebe01769.png')}
               alt="Salima Ballesteros — Fundadora y CEO de DIGIVANTEC"
               className="w-full max-h-[460px] object-contain rounded bg-white border border-neutral-200"
               referrerPolicy="no-referrer"
@@ -96,7 +97,7 @@ export const AboutPage: React.FC = () => {
           <div className="lg:col-span-6 bg-white border border-neutral-200 rounded-lg p-6 sm:p-8 space-y-5">
             <div className="flex items-center gap-4">
               <img
-                src="/assets/mango/mango-main.png"
+                src={assetUrl('/assets/mango/mango-main.png')}
                 alt="Mango — Mascota corporativa oficial de DIGIVANTEC"
                 className="w-20 h-20 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"

@@ -1,4 +1,5 @@
 import type { ServiceId } from './pricing';
+import { assetUrl } from './assets';
 
 export type SituationId =
   | 'sell_more'
@@ -151,7 +152,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Esta orientación preliminar prioriza Estrategia, Diagnóstico y Consultoría para detectar cuellos de botella antes de ejecutar inversión publicitaria.',
       rationaleEn:
         'This preliminary guidance prioritizes Business Strategy & Diagnostics to uncover bottlenecks before committing new ad spend.',
-      mangoImage: '/assets/mango/mango-thinking.png',
+      mangoImage: assetUrl('/assets/mango/mango-thinking.png'),
     };
   }
 
@@ -171,7 +172,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Priorizamos Embudos de Ventas para ordenar la calificación, el CRM y el seguimiento desde el primer contacto hasta el cierre.',
       rationaleEn:
         'We prioritize Sales Funnels & Automation to structure lead qualification, CRM workflows, and follow-up through closing.',
-      mangoImage: '/assets/mango/mango-curious.png',
+      mangoImage: assetUrl('/assets/mango/mango-curious.png'),
     };
   }
 
@@ -191,7 +192,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Sitios Web y Ecommerce construye la infraestructura digital necesaria antes de escalar pauta o automatizaciones.',
       rationaleEn:
         'Web Development & Ecommerce establishes the digital infrastructure required before scaling traffic or automation.',
-      mangoImage: '/assets/mango/mango-laptop.png',
+      mangoImage: assetUrl('/assets/mango/mango-laptop.png'),
     };
   }
 
@@ -209,7 +210,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Capacitación e Integración de Equipos profesionaliza al personal existente o diseña la estructura de tu departamento interno.',
       rationaleEn:
         'Corporate Training & Team Integration upskills existing staff or structures a dedicated internal marketing department.',
-      mangoImage: '/assets/mango/mango-headphones.png',
+      mangoImage: assetUrl('/assets/mango/mango-headphones.png'),
     };
   }
 
@@ -227,7 +228,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Eventos y Networking conecta vinculación presencial con seguimiento posterior para capitalizar cada oportunidad.',
       rationaleEn:
         'Corporate Events & Business Networking aligns live relationship-building with structured post-event follow-up.',
-      mangoImage: '/assets/mango/mango-consulting.png',
+      mangoImage: assetUrl('/assets/mango/mango-consulting.png'),
     };
   }
 
@@ -245,7 +246,7 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
         'Marketing Tradicional y Activaciones genera tráfico a sucursales y posicionamiento regional conectado con tus canales digitales.',
       rationaleEn:
         'Traditional Marketing & Brand Activations drives foot traffic and regional recall integrated with digital touchpoints.',
-      mangoImage: '/assets/mango/mango-cape.png',
+      mangoImage: assetUrl('/assets/mango/mango-cape.png'),
     };
   }
 
@@ -275,6 +276,6 @@ export function recommendServices(selectedIds: SituationId[]): RecommendationRes
       'Esta guía preliminar orienta tu punto de partida antes de solicitar una cotización personalizada o un diagnóstico formal.',
     rationaleEn:
       'This preliminary guide clarifies your starting point before requesting a custom quote or formal diagnostic.',
-    mangoImage: '/assets/mango/mango-growth.png',
+    mangoImage: assetUrl('/assets/mango/mango-growth.png'),
   };
 }

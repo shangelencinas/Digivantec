@@ -6,6 +6,7 @@ import { NeedsSelector } from '../components/NeedsSelector';
 import { ServiceComparator } from '../components/ServiceComparator';
 import { NewsletterSection } from '../components/NewsletterSection';
 import { SERVICES } from '../data/services';
+import { assetUrl } from '../lib/assets';
 import {
   EVENTS_LIST,
   HOME_FAQS,
@@ -149,13 +150,13 @@ export const HomePage: React.FC = () => {
             </div>
             <div className="lg:col-span-5 flex items-center gap-4 bg-white border border-neutral-200 rounded-lg p-4">
               <img
-                src="/assets/salima-portrait.png"
+                src={assetUrl('/assets/salima-portrait.png')}
                 alt="Salima Ballesteros"
                 className="w-16 h-16 rounded object-cover object-top border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"
               />
               <img
-                src="/assets/mango/mango-curious.png"
+                src={assetUrl('/assets/mango/mango-curious.png')}
                 alt="Mango"
                 className="w-16 h-16 rounded object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"
@@ -198,7 +199,7 @@ export const HomePage: React.FC = () => {
           <div className="lg:col-span-5" data-media-slot="salima-founder-portrait">
             <div className="bg-white border border-neutral-200 rounded-lg p-4">
               <img
-                src="/assets/aistudio/Retrato_corporativo_con_rizos_y_magenta_ebe01769.png"
+                src={assetUrl('/assets/aistudio/Retrato_corporativo_con_rizos_y_magenta_ebe01769.png')}
                 alt="Salima Ballesteros — Ingeniera en Sistemas Computacionales, Fundadora y CEO de DIGIVANTEC"
                 className="w-full max-h-[500px] object-contain rounded"
                 referrerPolicy="no-referrer"

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { assetUrl } from '../lib/assets';
 
 const INTEREST_TOPICS = [
   { id: 'Marketing', labelEs: 'Marketing', labelEn: 'Marketing' },
@@ -304,7 +305,7 @@ export const NewsletterSection: React.FC = () => {
           <div className="lg:col-span-5 space-y-4">
             <div className="flex items-center gap-4">
               <img
-                src="/assets/mango/mango-consulting.png"
+                src={assetUrl('/assets/mango/mango-consulting.png')}
                 alt="Mango con taza corporativa de DIGIVANTEC"
                 className="w-20 h-20 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"

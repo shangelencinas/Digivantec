@@ -3,6 +3,7 @@ import { Check } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { BUSINESS_SITUATIONS, recommendServices, type SituationId } from '../lib/recommender';
 import { getServiceById } from '../data/services';
+import { assetUrl } from '../lib/assets';
 
 export const NeedsSelector: React.FC = () => {
   const { lang, openQuoteModal, navigate, trackEvent } = useApp();
@@ -90,7 +91,7 @@ export const NeedsSelector: React.FC = () => {
           <div className="lg:col-span-5 bg-white border border-neutral-200 rounded-lg p-6 sm:p-8 space-y-6">
             <div className="flex items-center gap-4">
               <img
-                src={recommendation ? recommendation.mangoImage : '/assets/mango/mango-thinking.png'}
+                src={recommendation ? recommendation.mangoImage : assetUrl('/assets/mango/mango-thinking.png')}
                 alt="Mango — Consultor estratégico de DIGIVANTEC"
                 className="w-20 h-20 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"

@@ -9,6 +9,7 @@ import {
 } from '../data/content';
 import { getServiceById } from '../data/services';
 import { NewsletterForm, NewsletterSection } from '../components/NewsletterSection';
+import { assetUrl } from '../lib/assets';
 
 export const ProjectsPage: React.FC = () => {
   const { lang, openQuoteModal } = useApp();
@@ -193,7 +194,7 @@ export const InsightsPage: React.FC<{ articleSlug?: string }> = ({ articleSlug }
 
           <div className="bg-[#F7F7F8] border border-neutral-200 rounded-lg p-6 flex items-center gap-4">
             <img
-              src="/assets/mango/mango-curious.png"
+              src={assetUrl('/assets/mango/mango-curious.png')}
               alt="Mango"
               className="w-16 h-16 rounded-lg object-cover border border-neutral-200 shrink-0"
               referrerPolicy="no-referrer"

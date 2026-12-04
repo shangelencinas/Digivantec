@@ -38,7 +38,21 @@ export function findServiceBySlug(slug: string): ServiceId | undefined {
   return undefined;
 }
 
-export function buildPath(
+export function isStaticHashMode(): boolean {
+  return typeof window !== 'undefined' && window.location.hostname.endsWith('github.io');
+}
+
+export function getCurrentRoutePath(): string {
+  if (typeof window === 'undefined') return '/';
+  if (isStaticHashMode()) {
+    const hash = window.location.hash;
+    if (hash.startsWith('#/')) return hash.slice(1);
+    return '/';
+  }
+  return window.location.pathname;
+}
+
+export function buildRoutePath(
   lang: Language,
   key: RouteKey,
   params?: { serviceId?: ServiceId; articleSlug?: string }
@@ -73,6 +87,15 @@ export function buildPath(
     case 'admin':
       return `${prefix}/admin`;
   }
+}
+
+export function buildPath(
+  lang: Language,
+  key: RouteKey,
+  params?: { serviceId?: ServiceId; articleSlug?: string }
+): string {
+  const path = buildRoutePath(lang, key, params);
+  return isStaticHashMode() ? `#${path}` : path;
 }
 
 export function parsePath(pathname: string): ParsedRoute {

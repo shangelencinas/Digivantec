@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { getServiceById } from '../data/services';
+import { assetUrl } from '../lib/assets';
 
 const INQUIRY_INTENTS = [
   { id: 'service_question', es: 'Tengo dudas sobre un servicio.', en: 'I have a question about a service.' },
@@ -51,7 +52,7 @@ export const WhatsAppWidget: React.FC = () => {
           <div className="flex items-center justify-between gap-2 pb-2 border-b border-neutral-100">
             <div className="flex items-center gap-2.5">
               <img
-                src="/assets/mango/mango-expr-cool.png"
+                src={assetUrl('/assets/mango/mango-expr-cool.png')}
                 alt="Mango — Contacto rápido"
                 className="w-9 h-9 rounded-full object-cover border border-[#D6006D]"
                 referrerPolicy="no-referrer"
@@ -123,7 +124,7 @@ export const WhatsAppWidget: React.FC = () => {
         className="flex items-center gap-2 bg-white border border-neutral-300 hover:border-[#D6006D] shadow-md rounded-full pl-1.5 pr-3 sm:pl-2 sm:pr-4 py-1 sm:py-1.5 transition-colors cursor-pointer"
       >
         <img
-          src="/assets/mango/mango-expr-wink.png"
+          src={assetUrl('/assets/mango/mango-expr-wink.png')}
           alt="Mango"
           className="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-cover"
           referrerPolicy="no-referrer"

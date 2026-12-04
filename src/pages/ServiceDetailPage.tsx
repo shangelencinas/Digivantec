@@ -4,6 +4,7 @@ import { useApp } from '../context/AppContext';
 import { getServiceById } from '../data/services';
 import type { ServiceId } from '../lib/pricing';
 import { QuoteEngine } from '../components/QuoteEngine';
+import { assetUrl } from '../lib/assets';
 
 export const ServiceDetailPage: React.FC<{ serviceId: ServiceId }> = ({ serviceId }) => {
   const { lang, navigate, openQuoteModal } = useApp();
@@ -65,7 +66,7 @@ export const ServiceDetailPage: React.FC<{ serviceId: ServiceId }> = ({ serviceI
               />
               <div className="absolute left-3 bottom-3 w-20 h-20 rounded-lg overflow-hidden border-2 border-white shadow bg-white">
                 <img
-                  src="/assets/salima-portrait.png"
+                  src={assetUrl('/assets/salima-portrait.png')}
                   alt="Salima Ballesteros"
                   className="w-full h-full object-cover object-top"
                   referrerPolicy="no-referrer"

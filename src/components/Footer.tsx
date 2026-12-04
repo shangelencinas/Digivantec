@@ -2,6 +2,7 @@ import React from 'react';
 import { useApp } from '../context/AppContext';
 import { SERVICES } from '../data/services';
 import { buildPath } from '../lib/routes';
+import { assetUrl } from '../lib/assets';
 
 export const Footer: React.FC = () => {
   const { lang, navigate, toggleLanguage, openQuoteModal } = useApp();
@@ -22,7 +23,7 @@ export const Footer: React.FC = () => {
         <div className="bg-[#F7F7F8] border border-neutral-200 rounded-lg p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex items-center gap-4">
             <img
-              src="/assets/mango/mango-celebrating.png"
+              src={assetUrl('/assets/mango/mango-celebrating.png')}
               alt="Mango despidiéndose"
               className="w-20 h-20 rounded-lg object-cover border border-neutral-200 shrink-0"
               referrerPolicy="no-referrer"
@@ -51,7 +52,7 @@ export const Footer: React.FC = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-12 gap-8 text-sm">
           <div className="lg:col-span-4 space-y-4">
             <img
-              src="/assets/aistudio/DIGIVANTEC_LOGO_0ca5f084.png"
+              src={assetUrl('/assets/aistudio/DIGIVANTEC_LOGO_0ca5f084.png')}
               alt="DIGIVANTEC"
               className="h-8 w-auto object-contain"
               referrerPolicy="no-referrer"

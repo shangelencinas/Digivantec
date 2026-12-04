@@ -3,6 +3,7 @@ import { ChevronDown, Menu, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { SERVICES } from '../data/services';
 import { buildPath } from '../lib/routes';
+import { assetUrl } from '../lib/assets';
 
 export const Header: React.FC = () => {
   const { lang, route, navigate, toggleLanguage, openQuoteModal } = useApp();
@@ -63,7 +64,7 @@ export const Header: React.FC = () => {
           aria-label="DIGIVANTEC"
         >
           <img
-            src="/assets/aistudio/DIGIVANTEC_LOGO_0ca5f084.png"
+            src={assetUrl('/assets/aistudio/DIGIVANTEC_LOGO_0ca5f084.png')}
             alt="DIGIVANTEC"
             className="h-8 w-auto object-contain"
             referrerPolicy="no-referrer"
