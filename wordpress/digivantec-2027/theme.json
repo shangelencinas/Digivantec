@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1380px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#FFFFFF", "name": "White Canvas" },
+        { "slug": "contrast", "color": "#111111", "name": "Corporate Ink" },
+        { "slug": "primary", "color": "#D6006D", "name": "DIGIVANTEC Magenta" },
+        { "slug": "primary-dark", "color": "#A80055", "name": "DIGIVANTEC Magenta Dark" },
+        { "slug": "surface", "color": "#F7F7F8", "name": "Secondary Surface" },
+        { "slug": "muted", "color": "#52525B", "name": "Muted Text" },
+        { "slug": "hairline", "color": "#E5E7EB", "name": "Hairline Border" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Century Gothic\", \"Outfit\", \"Plus Jakarta Sans\", system-ui, sans-serif",
+          "slug": "display",
+          "name": "Corporate Display"
+        },
+        {
+          "fontFamily": "\"Plus Jakarta Sans\", \"Century Gothic\", system-ui, sans-serif",
+          "slug": "body",
+          "name": "Corporate Body"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "700"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--primary)",
+          "text": "#FFFFFF"
+        },
+        "border": {
+          "radius": "4px"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DIGIVANTEC 2027 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: digivantec-2027\n"
+
+msgid "Solicitar cotización personalizada"
+msgstr ""
+
+msgid "No todos los negocios necesitan lo mismo."
+msgstr ""
+
+msgid "No necesitas contratar todos nuestros servicios. Necesitas identificar cuáles tienen sentido para tu empresa."
+msgstr ""
+
+msgid "Primero entendemos. Después actuamos."
+msgstr ""
+
+msgid "La perspectiva de Salima"
+msgstr ""

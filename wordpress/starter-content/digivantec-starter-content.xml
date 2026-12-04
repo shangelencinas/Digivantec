@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>DIGIVANTEC</title>
+	<link>https://digivantec.com</link>
+	<description>Estrategia, marketing y ventas. Menos improvisación. Más estrategia.</description>
+	<language>es-MX</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+
+	<item>
+		<title>Sitios web y Ecommerce</title>
+		<wp:post_name>sitios-web-y-ecommerce</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Tu sitio web debería ser una herramienta de negocio, no solamente una tarjeta de presentación. Diseñamos, desarrollamos y reestructuramos plataformas digitales alineadas con los objetivos comerciales de cada empresa.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Embudos de ventas</title>
+		<wp:post_name>embudos-de-ventas</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Deja de perder oportunidades por falta de seguimiento. Diseñamos sistemas de captación, calificación, seguimiento y conversión de prospectos mediante procesos comerciales y herramientas tecnológicas.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Marketing digital</title>
+		<wp:post_name>marketing-digital</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Más que seguidores, necesitas oportunidades comerciales. Desarrollamos estrategias digitales alineadas con los objetivos comerciales, el comportamiento del consumidor y las características del mercado.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Estrategia, diagnóstico y consultoría</title>
+		<wp:post_name>estrategia-diagnostico-consultoria</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Antes de invertir más, descubre qué está limitando el crecimiento de tu negocio. Analizamos recursos, objetivos, procesos comerciales y ecosistemas de marketing.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Capacitación e integración de equipos</title>
+		<wp:post_name>capacitacion-e-integracion-de-equipos</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Construimos equipos, no dependencias. Capacitación empresarial práctica e integración estructural de departamentos internos de marketing.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Eventos y networking</title>
+		<wp:post_name>eventos-y-networking</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Las grandes oportunidades también suceden fuera de internet. Estrategias de relacionamiento, congresos, exposiciones y encuentros empresariales con propósito comercial.</p>]]></content:encoded>
+	</item>
+	<item>
+		<title>Marketing tradicional y activaciones</title>
+		<wp:post_name>marketing-tradicional-y-activaciones</wp:post_name>
+		<wp:status>publish</wp:status>
+		<wp:post_type>digi_service</wp:post_type>
+		<content:encoded><![CDATA[<p>Tu cliente no vive exclusivamente en internet. Medios tradicionales, punto de venta y experiencias presenciales conectadas con tu audiencia.</p>]]></content:encoded>
+	</item>
+</channel>
+</rss>

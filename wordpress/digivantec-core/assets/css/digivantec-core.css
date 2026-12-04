@@ -1,0 +1,25 @@
+.digivantec-wp-quote-card,
+.digivantec-newsletter-box,
+.digivantec-lab-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+  background: #ffffff;
+  color: #111111;
+}
+
+.digivantec-btn-primary {
+  display: inline-block;
+  background: #d6006d;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.digivantec-btn-primary:hover {
+  background: #a80055;
+}

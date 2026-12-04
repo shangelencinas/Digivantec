@@ -1,0 +1,8 @@
+{
+  "name": "DIGIVANTEC — Estrategia, Marketing y Ventas",
+  "description": "Firma especializada en estrategia, marketing, ventas, tecnología y crecimiento empresarial. Menos improvisación. Más estrategia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

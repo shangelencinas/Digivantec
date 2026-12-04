@@ -1,0 +1,2035 @@
+# PROYECTO: DIGIVANTEC WEB 2027 — CORPORATE GROWTH WEBSITE
+
+## 1. Rol y objetivo del proyecto
+
+Actúa como un equipo multidisciplinario senior especializado en:
+
+- Marketing estratégico y mercadotecnia.
+- Estrategias comerciales y crecimiento empresarial.
+- Psicología del consumidor.
+- Copywriting comercial.
+- Diseño UX/UI.
+- Optimización de tasas de conversión (CRO).
+- Desarrollo web full stack.
+- Desarrollo de temas y plugins para WordPress.
+- SEO técnico e internacional.
+- Automatización de marketing y ventas.
+- Branding y dirección creativa.
+- Inteligencia artificial aplicada a los negocios.
+
+Desarrolla una reestructuración integral del sitio web corporativo de DIGIVANTEC:
+
+https://digivantec.com/
+
+Genera un sitio web profesional, bilingüe, responsivo, interactivo, moderno, visualmente atractivo, funcional y preparado para su instalación e integración en WordPress.
+
+El resultado no debe limitarse a un prototipo visual. Debe incluir navegación funcional, páginas independientes, formularios, cotizadores, componentes reutilizables, gestión de contenidos y una arquitectura técnicamente mantenible.
+
+El nuevo sitio deberá estar disponible completamente en español e inglés.
+
+Posteriormente se integrará una plataforma independiente de diagnóstico y consultoría bajo el subdominio:
+
+https://lab.digivantec.com/
+
+No desarrollar nuevamente esa plataforma en este proyecto. Preparar únicamente su futura integración.
+
+## 2. Identidad y posicionamiento empresarial
+
+DIGIVANTEC es una firma especializada en estrategia, marketing, ventas, tecnología y crecimiento empresarial.
+
+No debe presentarse exclusivamente como una agencia de marketing digital, publicidad o administración de redes sociales.
+
+Su principal diferenciador consiste en analizar las necesidades particulares de cada empresa antes de recomendar una estrategia, herramienta, canal de comunicación o inversión.
+
+DIGIVANTEC reconoce que no todos los problemas empresariales se resuelven mediante publicidad digital.
+
+Dependiendo del diagnóstico, las soluciones pueden involucrar desarrollo tecnológico, estrategias comerciales, automatizaciones, capacitación, networking, medios tradicionales, eventos o campañas digitales.
+
+Mercados de interés:
+
+- México.
+- Estados Unidos.
+- Canadá.
+- Empresas internacionales interesadas en desarrollar oportunidades comerciales en estos mercados.
+
+### Posicionamiento propuesto en español
+
+**Estrategia, marketing y ventas.**
+
+### Posicionamiento propuesto en inglés
+
+**Strategy, Marketing & Sales.**
+
+### Concepto comercial
+
+**Menos improvisación. Más estrategia.**
+
+**Less guesswork. More strategy.**
+
+### Propuesta de valor
+
+Identificamos lo que limita el crecimiento de tu negocio y desarrollamos soluciones estratégicas para optimizar tus recursos, fortalecer tu posicionamiento y generar oportunidades comerciales.
+
+La comunicación debe ser profesional, inteligente, directa, cercana, consultiva y con toques de humor.
+
+Evitar promesas de resultados garantizados, frases genéricas de agencias, métricas inventadas y lenguaje excesivamente publicitario.
+
+## 3. Objetivos comerciales
+
+El sitio web debe funcionar como un ecosistema de:
+
+- Posicionamiento empresarial.
+- Presentación de servicios.
+- Educación de prospectos.
+- Identificación de necesidades empresariales.
+- Captación de clientes potenciales.
+- Generación de cotizaciones preliminares.
+- Calificación de prospectos.
+- Agendamiento de citas comerciales.
+- Fidelización de clientes.
+- Suscripción al newsletter.
+- Difusión de noticias y eventos.
+- Publicación de contenidos especializados.
+- Integración posterior con la plataforma de diagnóstico y consultoría.
+
+El sitio debe comunicar primero el valor de los servicios y posteriormente facilitar el proceso de cotización.
+
+## 4. Idiomas y experiencia internacional
+
+Desarrollar el sitio completamente en español e inglés.
+
+El idioma predeterminado será español.
+
+Incorporar un selector visible:
+
+ES | EN
+
+El selector debe:
+
+- Cambiar el idioma de toda la interfaz.
+- Mantener al usuario en la página equivalente.
+- Conservar las preferencias de idioma.
+- Mantener las respuestas del cotizador al cambiar de idioma.
+- Traducir formularios, botones, mensajes, ventanas emergentes y confirmaciones.
+- Traducir páginas de servicios, artículos, eventos y contenidos legales cuando estén disponibles.
+
+Utilizar inglés empresarial natural para el mercado norteamericano.
+
+No realizar traducciones literales que resulten poco profesionales.
+
+Preparar la arquitectura SEO internacional utilizando:
+
+- Español: digivantec.com/
+- Inglés: digivantec.com/en/
+- Etiquetas hreflang correspondientes.
+- Metadatos SEO independientes.
+- URL descriptivas por idioma.
+- Sitemap multilingüe.
+- Etiquetas canónicas correctas.
+
+No utilizar traducciones automáticas visibles sin revisión editorial.
+
+Los precios internos estarán expresados en pesos mexicanos. No realizar conversiones automáticas a dólares estadounidenses o canadienses sin una configuración administrativa autorizada.
+
+## 5. Branding y dirección visual
+
+Utilizar los archivos de identidad visual adjuntos como referencia oficial.
+
+El diseño debe ser minimalista, editorial, corporativo, contemporáneo y visualmente sofisticado.
+
+### Paleta cromática
+
+- Blanco como color predominante.
+- Negro para textos y elementos principales.
+- Magenta corporativo como color de acento.
+- Gris claro para divisiones y fondos secundarios.
+
+Utilizar inicialmente el magenta #D6006D como referencia y ajustarlo de acuerdo con el logotipo oficial.
+
+### Tipografía
+
+Utilizar Century Gothic como tipografía principal, siempre que se cuente con una licencia válida para uso web.
+
+Si no está disponible, utilizar una alternativa geométrica de apariencia similar y debidamente licenciada.
+
+Aplicar:
+
+- Títulos grandes y destacados.
+- Subtítulos claramente diferenciados.
+- Párrafos breves.
+- Jerarquías visuales consistentes.
+- Amplios espacios en blanco.
+- Iconografía lineal.
+- Botones sólidos en magenta.
+- Tarjetas minimalistas.
+- Bordes discretos.
+- Sombras ligeras.
+- Microinteracciones elegantes.
+
+El fondo general debe mantenerse blanco.
+
+Evitar fondos oscuros predominantes, degradados excesivos, efectos de neón, diseños saturados, ilustraciones infantiles y componentes genéricos de agencias de marketing.
+
+Respetar el logotipo original sin reinterpretarlo, deformarlo ni modificar sus proporciones.
+
+## 6. Avatar corporativo de Salima Ballesteros
+
+Utilizar la fotografía adjunta como referencia oficial del personaje corporativo de Salima Ballesteros, fundadora y CEO de DIGIVANTEC.
+
+Preservar estrictamente su identidad visual.
+
+Características físicas:
+
+- Mujer adulta de tez clara.
+- Rostro y facciones consistentes con la fotografía adjunta.
+- Cabello largo, voluminoso y rizado.
+- Color de cabello castaño cobrizo con reflejos naturales.
+- Rizos definidos que caen hasta el pecho.
+- Expresión segura, inteligente y profesional.
+- Maquillaje natural.
+- Textura de piel realista.
+- Proporciones corporales coherentes con la referencia.
+
+Vestimenta corporativa principal:
+
+- Polo negra de manga corta.
+- Logotipo original de DIGIVANTEC bordado en el pecho.
+- Pantalón magenta de vestir.
+- Tiro alto y pierna ancha.
+- Tenis blancos de plataforma.
+- Aretes geométricos de estilo contemporáneo.
+
+La vestimenta podrá variar según el contexto empresarial, conservando la identidad cromática de DIGIVANTEC.
+
+Estilo de las imágenes:
+
+- Fotografía hiperrealista.
+- Calidad editorial.
+- Iluminación profesional.
+- Texturas naturales.
+- Sin piel plástica.
+- Sin deformaciones anatómicas.
+- Sin apariencia de muñeca digital.
+- Sin reinterpretar sus facciones.
+- Sin modificar artificialmente su edad.
+
+Generar diferentes escenas del avatar:
+
+- Presentando la empresa.
+- Analizando información.
+- Trabajando frente a una computadora.
+- Impartiendo capacitación.
+- Realizando consultoría.
+- Participando en reuniones empresariales.
+- Planificando eventos.
+- Analizando campañas.
+- Interactuando con Mango.
+
+Las imágenes generadas serán recursos publicitarios ilustrativos y no deberán presentarse como fotografías documentales de proyectos reales.
+
+## 7. Mascota corporativa oficial: MANGO
+
+Utilizar el collage adjunto como referencia oficial.
+
+MANGO es la mascota corporativa de DIGIVANTEC.
+
+Debe funcionar como un personaje estratégico de comunicación, educación, orientación y conversión.
+
+Características físicas:
+
+- Gato doméstico macho.
+- Pelaje naranja atigrado.
+- Complexión robusta, redondeada y considerablemente gordita.
+- Mejillas pronunciadas.
+- Rostro simpático y expresivo.
+- Ojos verdes o verde avellana.
+- Lentes de sol negros.
+- Cadena gruesa dorada.
+- Medallón circular magenta con el símbolo de DIGIVANTEC.
+- Pelaje hiperrealista.
+- Apariencia fotográfica natural.
+
+No convertirlo en un personaje animado infantil, caricatura o gato de plástico.
+
+Mango debe conservar la misma identidad en todas sus representaciones.
+
+Puede utilizar accesorios según la escena:
+
+- Lentes de lectura.
+- Audífonos.
+- Corbata magenta.
+- Taza corporativa.
+- Laptop.
+- Libros.
+- Calendario.
+- Megáfono.
+- Acreditación empresarial.
+- Capa magenta.
+
+Expresiones y escenas:
+
+- Curioso.
+- Analítico.
+- Pensativo.
+- Sorprendido.
+- Celebrando.
+- Revisando resultados.
+- Analizando gráficas.
+- Leyendo noticias.
+- Agendando citas.
+- Recomendando servicios.
+- Acompañando cotizaciones.
+- Participando en eventos.
+- Actuando como aliado estratégico.
+
+Mango deberá transmitir inteligencia, confianza, humor y personalidad.
+
+Utilizarlo estratégicamente, sin saturar el sitio.
+
+Salima representa la autoridad profesional de DIGIVANTEC. Mango representa la personalidad, cercanía y comunicación de la marca.
+
+Si la herramienta no puede generar imágenes nuevas conservando la identidad de ambos personajes, utilizar las referencias adjuntas y preparar espacios claramente identificados para sustituir posteriormente las imágenes.
+
+No utilizar fotografías aleatorias de otras mujeres o gatos como sustitutos definitivos.
+
+## 8. Encabezado y navegación principal
+
+Diseñar un encabezado limpio, de fondo blanco y adaptable a dispositivos móviles.
+
+Menú principal en español:
+
+- Inicio.
+- Nosotros.
+- Servicios.
+- Diagnóstico y consultoría.
+- Proyectos.
+- DIGI INSIGHTS.
+- Eventos.
+- Contacto.
+
+Menú principal en inglés:
+
+- Home.
+- About Us.
+- Services.
+- Diagnostics & Consulting.
+- Projects.
+- DIGI INSIGHTS.
+- Events.
+- Contact.
+
+Agregar selector de idioma ES | EN.
+
+CTA destacado en español:
+
+**Solicitar cotización personalizada**
+
+CTA destacado en inglés:
+
+**Request a Custom Quote**
+
+El menú de servicios debe desplegar las siete categorías principales.
+
+En dispositivos móviles, utilizar una navegación compacta y accesible.
+
+El acceso a Diagnóstico y consultoría deberá estar preparado para dirigir posteriormente a lab.digivantec.com.
+
+## 9. Carrusel de banners principales
+
+Diseñar un carrusel de ocho banners corporativos.
+
+Cada banner debe presentar una composición fotográfica hiperrealista del avatar de Salima, Mango o ambos, en diferentes contextos empresariales.
+
+Características:
+
+- Fondo predominantemente blanco.
+- Textos negros.
+- Palabras estratégicas destacadas en magenta.
+- Composiciones de estilo editorial.
+- Fotografías integradas naturalmente.
+- Espacio suficiente para los títulos.
+- Botones visibles.
+- Diseño adaptable a dispositivos móviles.
+- Indicadores de navegación.
+- Flechas de navegación.
+- Transiciones elegantes.
+- Controles para detener la reproducción.
+- Compatibilidad con navegación mediante teclado.
+- Respeto a preferencias de movimiento reducido.
+
+Los textos deben ser elementos HTML independientes, no formar parte de las imágenes.
+
+El primer banner debe comunicar claramente la propuesta de valor sin depender de que el usuario observe los demás.
+
+Todos los banners utilizarán como CTA principal:
+
+Solicitar cotización personalizada.
+
+En inglés:
+
+Request a Custom Quote.
+
+No mostrar precios en ningún banner.
+
+### Banner 1. Presentación empresarial
+
+ES: ¿Y si el problema no es tu marketing, sino tu estrategia?
+
+EN: What if the problem isn't your marketing, but your strategy?
+
+Descripción: Identificamos oportunidades, optimizamos recursos y desarrollamos soluciones para impulsar tu negocio.
+
+Escena: Salima de pie con su uniforme corporativo y Mango sentado a su lado, utilizando lentes negros y cadena dorada.
+
+El CTA abrirá el selector de necesidades empresariales.
+
+### Banner 2. Sitios web y Ecommerce
+
+ES: Tu sitio web debería vender, no solo existir.
+
+EN: Your website should do more than just exist. It should sell.
+
+Escena: Salima trabajando frente a una computadora mientras Mango inspecciona una laptop con lentes de lectura.
+
+El entorno debe mostrar discretamente elementos de desarrollo web y comercio electrónico.
+
+### Banner 3. Embudos de ventas
+
+ES: Deja de coleccionar leads. Empieza a cerrar ventas.
+
+EN: Stop collecting leads. Start closing sales.
+
+Escena: Mango analizando un embudo comercial y Salima revisando un proceso de seguimiento de prospectos.
+
+### Banner 4. Marketing digital
+
+ES: Más que likes, necesitas clientes.
+
+EN: You need more than likes. You need customers.
+
+Escena: Salima analizando un tablero de resultados y Mango señalando una gráfica conceptual de crecimiento.
+
+No mostrar resultados numéricos inventados.
+
+### Banner 5. Estrategia y consultoría
+
+ES: Antes de invertir más, descubre qué está fallando.
+
+EN: Before investing more, find out what's holding you back.
+
+Escena: Salima en una sesión profesional de consultoría y Mango con lentes de lectura, una libreta y una taza corporativa.
+
+### Banner 6. Capacitación empresarial
+
+ES: Construimos equipos, no dependencias.
+
+EN: We build capable teams, not dependencies.
+
+Escena: Salima impartiendo una capacitación empresarial y Mango utilizando audífonos o señalando una pantalla.
+
+### Banner 7. Eventos y networking
+
+ES: Las oportunidades también suceden fuera de internet.
+
+EN: Business opportunities happen offline, too.
+
+Escena: Salima en un entorno de networking ejecutivo y Mango con una acreditación empresarial.
+
+### Banner 8. Marketing tradicional y activaciones
+
+ES: No todo el marketing sucede detrás de una pantalla.
+
+EN: Not all marketing happens behind a screen.
+
+Escena: Salima planificando una activación comercial y Mango utilizando un pequeño megáfono.
+
+## 10. Estructura de la página principal
+
+Organizar las secciones en el siguiente orden:
+
+1. Encabezado.
+2. Carrusel principal.
+3. Presentación y propuesta de valor de DIGIVANTEC.
+4. Selector inteligente de necesidades.
+5. Presentación de servicios principales.
+6. Comparador funcional de servicios.
+7. Metodología de trabajo.
+8. Presentación de DIGIVANTEC LAB.
+9. Presentación de la fundadora.
+10. Proyectos y casos de éxito.
+11. Clientes y testimonios autorizados.
+12. Mango recomienda.
+13. DIGI INSIGHTS.
+14. Próximos eventos.
+15. Suscripción al newsletter.
+16. Preguntas frecuentes.
+17. CTA final.
+18. Pie de página.
+
+Cada sección debe conducir al usuario hacia una acción lógica.
+
+Evitar páginas excesivamente largas en dispositivos móviles utilizando componentes expandibles, navegación contextual y contenidos resumidos.
+
+## 11. Servicios principales
+
+Crear siete páginas independientes de servicios.
+
+Cada página debe contar con:
+
+- Titular comercial.
+- Descripción del servicio.
+- Problemas empresariales que resuelve.
+- Público objetivo.
+- Situaciones en las que conviene contratarlo.
+- Soluciones y posibles entregables.
+- Beneficios.
+- Diferenciadores.
+- Alcance y exclusiones.
+- Servicios complementarios.
+- Preguntas frecuentes.
+- Imagen contextual de Salima o Mango.
+- CTA Solicitar cotización personalizada.
+- Cotizador específico.
+
+No mostrar precios directamente en las páginas informativas.
+
+### SERVICIO 1. SITIOS WEB Y ECOMMERCE
+
+EN: Web Development & Ecommerce.
+
+Especialidad: infraestructura digital.
+
+Titular:
+
+Tu sitio web debería ser una herramienta de negocio, no solamente una tarjeta de presentación.
+
+Descripción:
+
+Diseñamos, desarrollamos y reestructuramos plataformas digitales alineadas con los objetivos comerciales de cada empresa.
+
+Dirigido a:
+
+- Empresas que no cuentan con sitio web.
+- Empresas con sitios obsoletos.
+- Negocios que desean comenzar a vender por internet.
+- Empresas B2B que necesitan presencia corporativa.
+- Negocios que requieren catálogos digitales.
+- Empresas que necesitan integraciones tecnológicas.
+- Organizaciones que desean mejorar su experiencia de usuario.
+
+Soluciones:
+
+- Sitios web informativos.
+- Sitios corporativos.
+- Ecommerce.
+- WordPress.
+- WooCommerce.
+- Shopify.
+- Landing pages.
+- Reestructuración web.
+- Diseño UX/UI.
+- Integraciones.
+- SEO técnico inicial.
+- Analítica.
+- Mantenimiento.
+
+Diferenciador:
+
+Construye la infraestructura tecnológica sobre la cual operan otras estrategias de marketing y ventas.
+
+No incluye automáticamente publicidad digital, gestión de redes sociales ni procesos comerciales completos.
+
+### SERVICIO 2. EMBUDOS DE VENTAS
+
+EN: Sales Funnels & Automation.
+
+Especialidad: conversión comercial.
+
+Titular:
+
+Deja de perder oportunidades por falta de seguimiento.
+
+Descripción:
+
+Diseñamos sistemas de captación, calificación, seguimiento y conversión de prospectos mediante procesos comerciales y herramientas tecnológicas.
+
+Dirigido a:
+
+- Empresas que generan leads, pero no concretan suficientes ventas.
+- Negocios con procesos comerciales desorganizados.
+- Empresas que pierden clientes por falta de seguimiento.
+- Equipos comerciales que necesitan implementar un CRM.
+- Negocios que desean automatizar WhatsApp.
+- Empresas B2B con ciclos comerciales prolongados.
+- Negocios que necesitan escalar sus operaciones comerciales.
+
+Soluciones:
+
+- Diseño de embudos.
+- Automatización comercial.
+- CRM.
+- Landing pages.
+- WhatsApp Business.
+- Email marketing.
+- Calificación de prospectos.
+- Protocolos de seguimiento.
+- Remarketing.
+- Medición de conversiones.
+- Optimización de procesos de cierre.
+
+Diferenciador:
+
+Mientras el marketing genera demanda, los embudos optimizan lo que sucede desde el primer contacto hasta la conversión.
+
+No garantizar ventas ni atribuir todos los resultados exclusivamente a las automatizaciones.
+
+### SERVICIO 3. MARKETING DIGITAL
+
+EN: Digital Marketing.
+
+Especialidad: posicionamiento, visibilidad y generación de demanda.
+
+Titular:
+
+Más que seguidores, necesitas oportunidades comerciales.
+
+Descripción:
+
+Desarrollamos estrategias digitales alineadas con los objetivos comerciales, el comportamiento del consumidor y las características del mercado.
+
+Dirigido a:
+
+- Empresas que necesitan atraer nuevos clientes.
+- Negocios que desean posicionar su marca.
+- Empresas que necesitan generar demanda.
+- Marcas interesadas en publicidad digital.
+- Empresas que necesitan optimizar sus campañas.
+- Organizaciones que desean fortalecer su presencia digital.
+
+Soluciones:
+
+- Estrategia digital.
+- Meta Ads.
+- Google Ads.
+- TikTok Ads.
+- SEO.
+- SEM.
+- Marketing de contenidos.
+- Email marketing.
+- Remarketing.
+- Analítica.
+- Optimización de campañas.
+- Medición de resultados.
+
+Diferenciador:
+
+Se enfoca en atraer audiencias relevantes y generar oportunidades comerciales.
+
+La publicidad no sustituye la capacidad de atención, seguimiento y cierre del equipo comercial.
+
+Diferenciar claramente los honorarios profesionales del presupuesto publicitario.
+
+### SERVICIO 4. ESTRATEGIA, DIAGNÓSTICO Y CONSULTORÍA
+
+EN: Business Strategy, Diagnostics & Consulting.
+
+Especialidad: dirección estratégica y toma de decisiones.
+
+Titular:
+
+Antes de invertir más, descubre qué está limitando el crecimiento de tu negocio.
+
+Descripción:
+
+Analizamos los recursos, objetivos, procesos comerciales y ecosistemas de marketing de cada empresa para identificar oportunidades, prioridades y soluciones estratégicas.
+
+Dirigido a:
+
+- Empresarios que desconocen qué estrategia implementar.
+- Directivos que necesitan optimizar sus inversiones.
+- Empresas con resultados estancados.
+- Negocios que han invertido en marketing sin obtener los resultados esperados.
+- Emprendedores que necesitan estructurar su estrategia.
+- Empresas que cuentan con equipos internos, pero requieren dirección estratégica.
+- Organizaciones que desean una evaluación externa.
+
+Soluciones:
+
+- Diagnóstico estratégico.
+- Evaluación de ecosistemas digitales.
+- Análisis de marketing.
+- Análisis de procesos comerciales.
+- Identificación de cuellos de botella.
+- Priorización de inversiones.
+- Consultoría personalizada.
+- Planes estratégicos.
+- Estrategias de crecimiento.
+- Seguimiento.
+
+Diferenciador:
+
+Identifica qué hacer, por qué hacerlo y en qué orden.
+
+La contratación de consultoría no implica automáticamente contratar la implementación de las recomendaciones.
+
+El cliente puede implementar las estrategias con su equipo interno, DIGIVANTEC u otros proveedores.
+
+Preparar la integración posterior con:
+
+https://lab.digivantec.com/
+
+### SERVICIO 5. CAPACITACIÓN E INTEGRACIÓN DE EQUIPOS DE MARKETING
+
+EN: Marketing Team Development & Corporate Training.
+
+Especialidad: autonomía empresarial y profesionalización de equipos.
+
+Titular:
+
+Construimos equipos, no dependencias.
+
+Dividir este servicio en dos soluciones claramente diferenciadas.
+
+**A. Capacitación empresarial / Corporate Training**
+
+Dirigida a empresas que ya cuentan con personal, pero necesitan desarrollar conocimientos o habilidades específicas.
+
+Temáticas:
+
+- Inteligencia artificial aplicada al negocio.
+- Canva.
+- Meta Ads.
+- Google Ads.
+- WhatsApp Business.
+- CRM.
+- Marketing estratégico.
+- Analítica.
+- Prospección.
+- Ventas.
+- Automatización.
+
+Modalidades:
+
+- Talleres empresariales.
+- Capacitación personalizada.
+- Sesiones presenciales.
+- Sesiones en línea.
+
+**B. Integración de equipos de marketing / Marketing Team Development**
+
+Dirigida a empresas que desean crear, reorganizar o profesionalizar su departamento interno de marketing.
+
+Soluciones:
+
+- Evaluación de capacidades.
+- Definición de perfiles.
+- Identificación de funciones.
+- Selección de herramientas.
+- Definición de procesos.
+- Protocolos operativos.
+- Indicadores de desempeño.
+- Coordinación entre marketing y ventas.
+- Capacitación.
+- Acompañamiento estratégico según alcance.
+
+Diferenciador:
+
+La capacitación desarrolla habilidades individuales y colectivas.
+
+La integración de equipos desarrolla una estructura organizacional capaz de aplicar esas habilidades de manera estratégica.
+
+### SERVICIO 6. EVENTOS Y NETWORKING
+
+EN: Corporate Events & Business Networking.
+
+Especialidad: vinculación empresarial.
+
+Titular:
+
+Las grandes oportunidades también suceden fuera de internet.
+
+Descripción:
+
+Diseñamos y coordinamos estrategias de relacionamiento, eventos y experiencias empresariales orientadas a generar oportunidades comerciales y fortalecer el posicionamiento de las organizaciones.
+
+Dirigido a:
+
+- Empresas B2B.
+- Cámaras empresariales.
+- Asociaciones.
+- Organismos empresariales.
+- Empresas industriales.
+- Proveedores especializados.
+- Organizadores de congresos.
+- Exposiciones comerciales.
+- Empresas interesadas en establecer relaciones estratégicas.
+
+Soluciones:
+
+- Coordinación estratégica de eventos.
+- Congresos.
+- Exposiciones.
+- Encuentros empresariales.
+- Networking.
+- Vinculación comercial.
+- Comunicación de eventos.
+- Captación de asistentes.
+- Activación de patrocinadores.
+- Seguimiento de contactos.
+
+Diferenciador:
+
+No se limita a la logística. Busca que cada encuentro tenga un propósito empresarial y comercial.
+
+No garantizar alianzas, contratos ni ventas como consecuencia del networking.
+
+### SERVICIO 7. MARKETING TRADICIONAL Y ACTIVACIONES
+
+EN: Traditional Marketing & Brand Activations.
+
+Especialidad: posicionamiento territorial y experiencias presenciales.
+
+Titular:
+
+Tu cliente no vive exclusivamente en internet.
+
+Descripción:
+
+Diseñamos estrategias que aprovechan medios tradicionales, espacios físicos y experiencias presenciales para conectar con las audiencias relevantes de cada empresa.
+
+Dirigido a:
+
+- Negocios con establecimientos físicos.
+- Marcas de consumo.
+- Empresas con presencia regional.
+- Negocios que necesitan generar tráfico hacia sucursales.
+- Empresas que desean incrementar su reconocimiento.
+- Organizaciones con públicos que utilizan medios tradicionales.
+- Empresas interesadas en complementar campañas digitales.
+
+Soluciones:
+
+- Radio.
+- Prensa.
+- Publicidad exterior.
+- Activaciones de marca.
+- Promociones.
+- Experiencias comerciales.
+- Publicidad en puntos de venta.
+- Material promocional.
+- Campañas territoriales.
+- Integración de estrategias digitales y tradicionales.
+
+Diferenciador:
+
+Conecta con públicos y oportunidades que no necesariamente se encuentran en internet.
+
+La elección de los medios debe responder al comportamiento del público objetivo y a las necesidades empresariales.
+
+## 12. Comparador educativo de servicios
+
+Crear una sección denominada:
+
+**No todos los negocios necesitan lo mismo.**
+
+EN: Every business has different needs.
+
+Explicar visualmente la función de cada servicio:
+
+- Estrategia y consultoría: define el rumbo.
+- Marketing digital: atrae y genera demanda.
+- Sitios web y Ecommerce: proporciona infraestructura digital.
+- Embudos de ventas: organiza y convierte oportunidades.
+- Capacitación: desarrolla conocimientos.
+- Integración de equipos: fortalece la estructura interna.
+- Eventos y networking: amplía las oportunidades empresariales.
+- Marketing tradicional: genera presencia territorial y experiencias presenciales.
+
+Utilizar iconografía minimalista y una representación de Mango señalando los diferentes servicios.
+
+Mensaje final:
+
+No necesitas contratar todos nuestros servicios. Necesitas identificar cuáles tienen sentido para tu empresa.
+
+CTA: Solicitar cotización personalizada.
+
+## 13. Selector inteligente de necesidades
+
+Crear un componente interactivo denominado:
+
+**Mango te ayuda a elegir.**
+
+EN: Mango helps you find the right solution.
+
+Preguntar al usuario:
+
+¿Qué necesita tu negocio en este momento?
+
+Permitir seleccionar una o varias situaciones:
+
+- Necesito vender más.
+- No tengo suficientes clientes.
+- Recibo prospectos, pero no logro cerrar ventas.
+- Mi sitio web no genera resultados.
+- Quiero comenzar a vender por internet.
+- Mi publicidad no está funcionando.
+- Necesito capacitar a mi equipo.
+- Quiero crear un departamento de marketing.
+- Necesito automatizar procesos.
+- Quiero posicionar mi empresa.
+- Necesito generar relaciones comerciales.
+- Quiero organizar un evento.
+- Necesito mejorar la presencia física de mi negocio.
+- No sé exactamente qué está fallando.
+
+Generar recomendaciones basadas en reglas comerciales explicables.
+
+No confundir este selector con un diagnóstico profesional.
+
+Mostrar una recomendación principal y, cuando se justifique, servicios complementarios.
+
+Ejemplo:
+
+Mango recomienda:
+
+Si ya recibes prospectos, pero no concretas suficientes ventas, quizá no necesites invertir más en publicidad. Podríamos comenzar revisando tu proceso de seguimiento comercial.
+
+CTA: Solicitar cotización personalizada.
+
+## 14. Política de precios y cotizaciones
+
+REGLA OBLIGATORIA:
+
+Los precios no deben aparecer en ninguna página informativa, banner, tarjeta de servicios, menú, ventana emergente, artículo, metadato SEO o sección comercial.
+
+Los precios serán utilizados exclusivamente como parámetros internos del cotizador.
+
+El visitante conocerá una estimación preliminar después de responder las preguntas correspondientes al servicio seleccionado y antes de agendar una cita.
+
+Todos los CTA comerciales deben utilizar exactamente:
+
+ES: Solicitar cotización personalizada.
+
+EN: Request a Custom Quote.
+
+Los botones operativos de navegación, newsletter, agenda y formularios podrán utilizar textos específicos correspondientes a su función.
+
+## 15. Base interna autorizada de precios
+
+Configurar exclusivamente los siguientes valores en pesos mexicanos:
+
+| Servicio | Precio base MXN | Modalidad |
+|---|---:|---|
+| Sitio web informativo | $15,900 | Por proyecto |
+| Ecommerce | $30,800 | Por proyecto |
+| Mantenimiento web | $3,800 | Anual |
+| Embudos de ventas | $18,900 | Implementación |
+| Marketing digital | $9,900 | Mensual |
+| Configuración Google Ads | $8,000 | Configuración inicial |
+| Gestión Google Ads | $6,000 | Mensual, configurable |
+| Diagnóstico estratégico | $2,900 | Sesión |
+| Capacitación empresarial | $8,900 | 4 horas, de 1 a 4 personas |
+| Integración de equipos de marketing | $15,900 | De 1 a 4 personas |
+| Eventos y networking | A cotizar | Según horas, lugar, alcance y aforo |
+| Marketing tradicional y activaciones | A cotizar | Según requerimientos |
+
+No inventar importes adicionales, porcentajes, descuentos ni multiplicadores.
+
+No utilizar precios de cero pesos para servicios que requieren evaluación personalizada.
+
+Los precios deben almacenarse de manera centralizada, preferentemente del lado del servidor y administrarse desde WordPress.
+
+El tratamiento del IVA deberá ser configurable administrativamente antes de publicar el cotizador.
+
+## 16. Motor de cotización personalizada
+
+Desarrollar un sistema centralizado de cotización con formularios específicos para cada servicio.
+
+La experiencia debe ser progresiva, sencilla, bilingüe y acompañada visualmente por Mango.
+
+### Etapa 1. Selección del servicio
+
+Identificar automáticamente el servicio desde el cual ingresó el visitante.
+
+Permitir seleccionar servicios complementarios cuando corresponda.
+
+### Etapa 2. Identificación de necesidades
+
+Presentar preguntas específicas según la categoría seleccionada.
+
+Utilizar campos condicionales.
+
+Incluir barra de progreso.
+
+Permitir regresar y modificar respuestas.
+
+### Etapa 3. Requerimientos
+
+Identificar las características técnicas, comerciales y operativas del proyecto.
+
+No solicitar contraseñas ni información confidencial innecesaria.
+
+### Etapa 4. Estimación de inversión
+
+Mostrar:
+
+**Cotización desde $X MXN**
+
+En inglés:
+
+**Estimated investment starting at $X MXN**
+
+Incluir:
+
+Esta estimación constituye una referencia inicial. La cotización definitiva dependerá del alcance, complejidad y necesidades particulares del proyecto, determinadas durante el diagnóstico o levantamiento de requerimientos.
+
+Mostrar:
+
+- Servicio seleccionado.
+- Modalidad de contratación.
+- Precio base autorizado.
+- Requerimientos identificados.
+- Conceptos incluidos.
+- Conceptos pendientes de evaluación.
+- Posibles costos externos.
+- Impuestos según configuración administrativa.
+
+No presentar el precio base como una cotización definitiva.
+
+No incrementar artificialmente el precio utilizando el presupuesto declarado por el prospecto.
+
+Cuando no existan tarifas adicionales autorizadas, identificar los conceptos pendientes de evaluación.
+
+Para eventos y marketing tradicional, mostrar únicamente una solicitud de evaluación personalizada, sin importe automático.
+
+### Etapa 5. Datos del prospecto
+
+Solicitar:
+
+- Nombre completo.
+- Empresa.
+- Cargo.
+- Correo electrónico.
+- Teléfono o WhatsApp.
+- Ciudad.
+- País.
+- Presupuesto disponible.
+- Fecha estimada de inicio.
+- Responsable de autorizar el proyecto.
+- Objetivo empresarial.
+- Disposición para implementar cambios.
+
+Permitir seleccionar presupuesto por definir.
+
+Mostrar aviso de privacidad y condiciones de tratamiento de datos.
+
+No suscribir automáticamente al prospecto al newsletter.
+
+### Etapa 6. Cita comercial
+
+Después de mostrar la estimación, ofrecer la opción:
+
+ES: Agendar cita.
+
+EN: Schedule a Meeting.
+
+Mostrar un resumen de la solicitud.
+
+Enviar la información al administrador o CRM cuando exista una integración funcional.
+
+La cita comercial tendrá como finalidad determinar el alcance y elaborar una propuesta definitiva.
+
+No confundir la cita comercial con una sesión profesional de diagnóstico estratégico.
+
+El diagnóstico de pago se contratará posteriormente desde DIGIVANTEC LAB.
+
+## 17. Preguntas específicas de cada cotizador
+
+### Sitios web y Ecommerce
+
+- Tipo de sitio requerido.
+- Desarrollo nuevo o reestructuración.
+- Plataforma actual.
+- URL del sitio existente.
+- Número de páginas.
+- Número de productos.
+- Idiomas.
+- Métodos de pago.
+- Métodos de envío.
+- Catálogo.
+- Integraciones.
+- Automatizaciones.
+- Disponibilidad de fotografías y contenidos.
+- Mantenimiento requerido.
+- Funcionalidades especiales.
+
+### Embudos de ventas
+
+- Modelo de negocio B2B, B2C o mixto.
+- Producto o servicio.
+- Ticket promedio.
+- Volumen de prospectos.
+- Canales de captación.
+- Ciclo de venta.
+- Proceso actual de seguimiento.
+- CRM existente.
+- Número de vendedores.
+- Automatizaciones requeridas.
+- Principales dificultades comerciales.
+
+### Marketing digital
+
+- Objetivo comercial.
+- Mercado objetivo.
+- Ubicación geográfica.
+- Plataformas de interés.
+- Canales actuales.
+- Presupuesto publicitario.
+- Historial de campañas.
+- Necesidades de producción de contenido.
+- Equipo interno.
+- Infraestructura digital.
+- Indicadores disponibles.
+
+Diferenciar la inversión publicitaria de los honorarios profesionales.
+
+Evitar sumar automáticamente la gestión general de marketing digital y Google Ads si existe superposición de alcances.
+
+### Estrategia y consultoría
+
+- Giro empresarial.
+- Antigüedad del negocio.
+- Objetivos comerciales.
+- Principales dificultades.
+- Estrategias actuales.
+- Canales de comunicación.
+- Existencia de equipo comercial.
+- Problemas de marketing y ventas.
+- Tipo de acompañamiento requerido.
+- Disposición para implementar cambios.
+
+No sustituir el cuestionario profesional de prediagnóstico de DIGIVANTEC LAB.
+
+### Capacitación e integración de equipos
+
+- Tipo de servicio.
+- Número de participantes.
+- Temáticas.
+- Nivel de conocimientos.
+- Modalidad.
+- Horas requeridas.
+- Áreas involucradas.
+- Herramientas actuales.
+- Existencia de departamento de marketing.
+- Necesidades de seguimiento.
+
+Aplicar la tarifa base de capacitación únicamente a grupos de una a cuatro personas y cuatro horas de capacitación.
+
+Aplicar la tarifa base de integración de equipos únicamente para grupos de una a cuatro personas.
+
+Los alcances superiores requieren evaluación personalizada.
+
+### Eventos y networking
+
+- Tipo de evento.
+- Fecha.
+- Hora.
+- Duración.
+- Ciudad.
+- Lugar.
+- Recinto.
+- Modalidad.
+- Aforo.
+- Perfil de asistentes.
+- Objetivo empresarial.
+- Patrocinadores.
+- Alcance de coordinación.
+- Promoción.
+- Producción.
+- Logística.
+- Presupuesto disponible.
+
+No generar automáticamente un precio.
+
+### Marketing tradicional y activaciones
+
+- Objetivo.
+- Tipo de campaña.
+- Público objetivo.
+- Ciudad.
+- Cobertura.
+- Medios de interés.
+- Número de ubicaciones.
+- Duración.
+- Materiales.
+- Personal requerido.
+- Producción.
+- Permisos.
+- Presupuesto.
+- Necesidades de medición.
+
+No generar automáticamente un precio.
+
+## 18. Metodología DIGIVANTEC
+
+Crear una sección denominada:
+
+**Primero entendemos. Después actuamos.**
+
+EN: Understand first. Act strategically.
+
+Presentar cinco etapas:
+
+01. Diagnóstico.
+
+Identificamos necesidades, objetivos, recursos y oportunidades.
+
+02. Estrategia.
+
+Definimos prioridades y desarrollamos un plan personalizado.
+
+03. Implementación.
+
+Ejecutamos las soluciones adecuadas según el proyecto contratado.
+
+04. Medición.
+
+Analizamos indicadores y resultados.
+
+05. Optimización.
+
+Ajustamos las estrategias e identificamos oportunidades de mejora.
+
+Utilizar un diseño visual conectado con iconografía negra y magenta.
+
+Incorporar a Salima como figura de autoridad y a Mango como acompañante del proceso.
+
+## 19. Integración futura con DIGIVANTEC LAB
+
+Preparar una sección especializada para presentar la plataforma:
+
+**DIGIVANTEC LAB**
+
+Subdominio oficial:
+
+https://lab.digivantec.com/
+
+Esta plataforma será incorporada posteriormente y estará enfocada en:
+
+- Diagnósticos estratégicos.
+- Consultoría personalizada.
+- Planes de crecimiento.
+- Reservas.
+- Pagos en línea.
+- Cuestionario de prediagnóstico.
+- Sesiones de consultoría.
+- Entrega de recomendaciones.
+- Seguimiento.
+
+No reconstruir la landing existente.
+
+No inventar sus planes, precios, condiciones ni integraciones.
+
+El sitio corporativo y DIGIVANTEC LAB deben mantener identidades visuales compatibles, pero funciones comerciales independientes.
+
+El sitio corporativo se concentra en presentar servicios, cotizar proyectos y generar citas comerciales.
+
+DIGIVANTEC LAB se concentra en vender conocimiento, análisis y dirección estratégica.
+
+Preparar:
+
+- Enlaces configurables.
+- Control de activación del subdominio.
+- Transferencia de parámetros UTM.
+- Continuidad del idioma cuando sea compatible.
+- Medición coordinada de conversiones.
+- Integración futura con CRM.
+- Posibilidad de compartir identificadores no sensibles de prospectos mediante mecanismos seguros.
+
+No transmitir respuestas confidenciales del cuestionario en parámetros URL.
+
+Mientras el subdominio no esté publicado, mantener desactivados los enlaces externos y ofrecer una solicitud de información sobre consultoría.
+
+No generar enlaces rotos ni simular reservas o pagos.
+
+## 20. Recomendaciones de Mango
+
+Crear un componente reutilizable denominado:
+
+**Mango recomienda.**
+
+EN: Mango recommends.
+
+Mostrar recomendaciones contextualizadas según el servicio consultado.
+
+Ejemplos:
+
+Sitios web:
+
+Si tu sitio web tarda más en cargar que yo en levantarme de una siesta, tenemos algo que revisar.
+
+Embudos:
+
+Conseguir prospectos y no darles seguimiento es como comprar croquetas y olvidar dónde las guardaste.
+
+Marketing digital:
+
+Más likes no siempre significan más ventas. Revisemos qué sucede después del clic.
+
+Consultoría:
+
+Antes de gastar más, quizá convenga descubrir por qué no está funcionando lo que ya haces.
+
+Capacitación:
+
+Una buena estrategia también necesita un equipo que sepa ejecutarla.
+
+Eventos:
+
+El networking no consiste en coleccionar tarjetas, sino en construir relaciones.
+
+Marketing tradicional:
+
+No todo se resuelve con una campaña de Facebook. A veces hay que salir de la oficina.
+
+Cada recomendación comercial deberá incluir el CTA:
+
+Solicitar cotización personalizada.
+
+Traducir y adaptar el humor al idioma inglés, evitando traducciones literales poco naturales.
+
+## 21. Ventanas emergentes inteligentes
+
+Crear un sistema administrable de ventanas emergentes con Mango.
+
+### Popup de orientación estratégica
+
+Escena: Mango pensativo, con una pata cerca del rostro.
+
+Título:
+
+¿Todavía no sabes qué necesita tu negocio?
+
+Descripción:
+
+No tienes que elegir un servicio a ciegas. Podemos ayudarte a identificar qué estrategia tiene sentido para tu empresa.
+
+CTA: Solicitar cotización personalizada.
+
+### Popup de cotización pendiente
+
+Escena: Mango observando una libreta o laptop.
+
+Título:
+
+¿Dejamos tu proyecto a medias?
+
+Permitir continuar o salir libremente.
+
+Conservar los datos no sensibles de la solicitud cuando sea técnicamente posible y autorizado.
+
+### Popup de recomendaciones
+
+Mostrar recomendaciones relacionadas con el servicio consultado.
+
+### Popup de newsletter
+
+Mostrar a Mango leyendo un periódico empresarial, acompañado de una taza de café o laptop.
+
+Reglas generales:
+
+- No mostrar ventanas inmediatamente al ingresar.
+- No mostrar varias ventanas simultáneamente.
+- Incorporar cierre claramente visible.
+- Controlar la frecuencia.
+- No mostrar nuevamente una ventana cerrada durante la misma sesión.
+- No interrumpir cotizaciones, reservas o pagos.
+- Respetar preferencias de privacidad.
+- Mantener accesibilidad mediante teclado.
+- No utilizar patrones engañosos o mecanismos invasivos.
+
+## 22. Newsletter DIGI INSIGHTS
+
+Crear un newsletter denominado:
+
+**DIGI INSIGHTS**
+
+Subtítulo en español:
+
+Marketing, ventas y estrategia sin tanto rollo.
+
+Subtítulo en inglés:
+
+Marketing, sales and strategy without the fluff.
+
+Objetivo:
+
+Construir una comunidad de empresarios, directivos, profesionales y emprendedores interesados en mejorar sus conocimientos y mantenerse informados.
+
+Contenidos:
+
+- Datos curiosos sobre marketing y ventas.
+- Comportamiento del consumidor.
+- Tendencias empresariales.
+- Inteligencia artificial.
+- Ecommerce.
+- Tecnología.
+- Recomendaciones comerciales.
+- Estrategias empresariales.
+- Promociones exclusivas.
+- Noticias relevantes.
+- Eventos.
+- Networking.
+
+Título del popup:
+
+**Menos spam. Más estrategia.**
+
+EN: Less spam. More strategy.
+
+Descripción:
+
+Recibe datos curiosos, tendencias, recomendaciones, noticias relevantes, promociones y eventos que podrían interesarte.
+
+Campos:
+
+- Nombre.
+- Correo electrónico.
+- Empresa, opcional.
+- Temas de interés, opcional.
+- Idioma preferido.
+
+CTA:
+
+ES: Quiero recibir DIGI INSIGHTS.
+
+EN: Subscribe to DIGI INSIGHTS.
+
+Integrar:
+
+- Consentimiento explícito.
+- Aviso de privacidad.
+- Confirmación de suscripción.
+- Prevención de duplicados.
+- Segmentación por idioma e intereses.
+- Doble confirmación configurable.
+- Enlace de cancelación.
+- Proveedor de email marketing configurable.
+- Registro de origen de suscripción.
+
+Crear una sección permanente de suscripción y una ventana emergente.
+
+Activar el popup después de una interacción significativa, como 45 segundos de navegación o recorrer el 60% de un artículo.
+
+No mostrarlo a usuarios ya suscritos cuando sea posible identificar ese estado de manera legítima.
+
+## 23. Centro editorial y contenidos
+
+Crear un centro de contenidos bajo:
+
+digivantec.com/insights/
+
+Versión inglesa:
+
+digivantec.com/en/insights/
+
+Utilizar el nombre DIGI INSIGHTS.
+
+Categorías:
+
+- Marketing.
+- Ventas.
+- Inteligencia artificial.
+- Tecnología.
+- Ecommerce.
+- Estrategia empresarial.
+- Datos curiosos.
+- Noticias.
+- Eventos.
+- Networking.
+- Promociones.
+
+Cada artículo debe incluir:
+
+- Título.
+- Imagen destacada.
+- Fecha.
+- Autor.
+- Categoría.
+- Tiempo de lectura.
+- Contenido.
+- Fuentes cuando corresponda.
+- Artículos relacionados.
+- Botones para compartir.
+- Recomendación contextual de Mango.
+- Formulario de suscripción.
+- CTA comercial relacionado.
+
+No generar noticias ficticias ni presentar contenido de demostración como información real.
+
+Preparar la gestión mediante el sistema de entradas de WordPress.
+
+## 24. Presentación de Salima Ballesteros
+
+Crear una sección institucional y editorial denominada:
+
+**La perspectiva de Salima.**
+
+EN: Salima's Perspective.
+
+Presentar a Salima Ballesteros como ingeniera en sistemas computacionales, fundadora y CEO de DIGIVANTEC y consultora especializada en estrategia, marketing, tecnología y ventas.
+
+Utilizar su avatar corporativo.
+
+Comunicar su filosofía profesional:
+
+No todas las empresas necesitan invertir más en marketing. Algunas necesitan mejorar sus procesos comerciales, fortalecer sus equipos o descubrir por qué sus estrategias actuales no están funcionando.
+
+Destacar:
+
+- Visión estratégica.
+- Experiencia empresarial.
+- Desarrollo tecnológico.
+- Consultoría.
+- Formación de equipos.
+- Vinculación empresarial.
+- Crecimiento comercial.
+
+Incluir acceso a sus redes profesionales:
+
+Instagram: @salima.digital
+
+Instagram corporativo: @digivantec
+
+No inventar certificaciones, reconocimientos, clientes ni información biográfica.
+
+## 25. Proyectos y casos de éxito
+
+Recuperar los proyectos reales del sitio anterior cuando exista acceso a su contenido.
+
+Organizarlos por categorías:
+
+- Desarrollo web.
+- Ecommerce.
+- Marketing.
+- Estrategia.
+- Automatización.
+- Capacitación.
+- Eventos.
+
+Cada proyecto debe permitir documentar:
+
+- Contexto.
+- Necesidad empresarial.
+- Solución implementada.
+- Alcance.
+- Resultados verificables.
+- Fotografías reales.
+- Testimonios autorizados.
+
+No inventar resultados, estadísticas, porcentajes de crecimiento, testimonios o logotipos de clientes.
+
+Si no existe información suficiente, crear estructuras editables que permanezcan sin publicar hasta contar con contenido autorizado.
+
+## 26. Eventos
+
+Crear una sección de eventos empresariales.
+
+Permitir administrar:
+
+- Nombre del evento.
+- Descripción.
+- Fecha.
+- Horario.
+- Lugar.
+- Modalidad.
+- Imagen.
+- Organizador.
+- Categoría.
+- Enlace de registro.
+- Estado del evento.
+
+Diferenciar:
+
+- Eventos organizados por DIGIVANTEC.
+- Eventos donde DIGIVANTEC participa.
+- Eventos recomendados.
+- Capacitaciones y talleres.
+
+Mostrar únicamente eventos reales y autorizados.
+
+Incluir suscripción al newsletter para recibir futuras novedades.
+
+## 27. WhatsApp y elementos de confianza
+
+Incluir un acceso flotante y discreto a WhatsApp.
+
+Integrar una pequeña representación de Mango.
+
+Permitir seleccionar:
+
+- Tengo dudas sobre un servicio.
+- Quiero solicitar una cotización.
+- Necesito información sobre consultoría.
+- Necesito ayuda con mi solicitud.
+- Quiero hablar con una persona.
+
+Generar mensajes precargados según el servicio consultado.
+
+El número de WhatsApp, correo y demás datos de contacto deberán ser configurables desde WordPress.
+
+No inventar números telefónicos ni direcciones.
+
+Incorporar:
+
+- Información empresarial.
+- Datos de contacto verificados.
+- Aviso de privacidad.
+- Términos y condiciones.
+- Políticas comerciales.
+- Información clara sobre cotizaciones.
+- Mensajes de confirmación.
+- Medidas de confianza verificables.
+
+No utilizar sellos, garantías o certificaciones inexistentes.
+
+## 28. CRM y automatización comercial
+
+Preparar integraciones configurables con CRM y herramientas de email marketing.
+
+No depender obligatoriamente de un proveedor específico.
+
+Registrar:
+
+- Datos del prospecto.
+- Empresa.
+- Idioma.
+- Servicio solicitado.
+- Necesidad principal.
+- Requerimientos.
+- Presupuesto.
+- Estimación presentada.
+- Fecha de solicitud.
+- Origen de adquisición.
+- Parámetros UTM.
+- Consentimientos.
+- Estado comercial.
+
+Estados sugeridos:
+
+- Nuevo prospecto.
+- Cotizador iniciado.
+- Cotización solicitada.
+- Prospecto calificado.
+- Cita solicitada.
+- Cita confirmada.
+- Propuesta enviada.
+- Negociación.
+- Cliente.
+- Seguimiento.
+
+Permitir exportar solicitudes en CSV con permisos administrativos.
+
+Preparar webhooks seguros para futuras integraciones.
+
+No simular envíos o sincronizaciones cuando no existan credenciales.
+
+## 29. Arquitectura técnica para WordPress
+
+REQUISITO PRIORITARIO:
+
+El resultado debe estar preparado desde el inicio para integrarse e instalarse en WordPress.
+
+No desarrollar una aplicación React independiente que posteriormente requiera reconstruirse completamente para funcionar en WordPress.
+
+La arquitectura de producción deberá separar:
+
+A. Tema visual de WordPress.
+
+B. Plugin de funcionalidades comerciales de DIGIVANTEC.
+
+C. Sistema de contenidos de WordPress.
+
+D. Integraciones externas.
+
+E. Plataforma independiente DIGIVANTEC LAB.
+
+Utilizar preferentemente un tema de bloques de WordPress, compatible con el editor Gutenberg y la edición visual del sitio.
+
+Priorizar la edición de páginas y contenidos sin modificar el código.
+
+### Tema personalizado
+
+Nombre:
+
+digivantec-2027
+
+Incluir la estructura correspondiente:
+
+- style.css
+- functions.php
+- theme.json
+- templates/
+- parts/
+- patterns/
+- assets/
+- languages/
+- screenshot.png
+- README.md
+
+Crear las plantillas correspondientes a:
+
+- Página de inicio.
+- Páginas interiores.
+- Servicios.
+- Proyectos.
+- Artículos.
+- Archivos de contenido.
+- Eventos.
+- Contacto.
+- Resultados de búsqueda.
+- Página 404.
+
+Utilizar componentes reutilizables y estilos globales.
+
+Las páginas deben utilizar el sistema nativo de contenidos de WordPress.
+
+### Plugin personalizado
+
+Nombre:
+
+digivantec-core
+
+Separar del tema todas las funcionalidades comerciales que deban conservarse incluso si se cambia el diseño.
+
+El plugin debe administrar:
+
+- Cotizadores.
+- Precios.
+- Formularios.
+- Reglas de recomendación.
+- Solicitudes comerciales.
+- Prospectos.
+- Ventanas emergentes.
+- Newsletter.
+- Integraciones.
+- Enlaces de DIGIVANTEC LAB.
+- Configuraciones administrativas.
+
+Utilizar APIs nativas de WordPress y endpoints REST seguros cuando sean necesarios.
+
+Los cálculos definitivos de cotización deberán realizarse o validarse del lado del servidor.
+
+No permitir que los visitantes modifiquen las tarifas desde el navegador.
+
+### Compatibilidad multilingüe
+
+Preparar las cadenas de interfaz para traducción mediante las funciones de internacionalización de WordPress.
+
+Incluir archivos de traducción cuando corresponda.
+
+La arquitectura debe ser compatible con soluciones multilingües como Polylang o WPML, sin exigir una licencia de pago que no haya sido autorizada.
+
+Utilizar un único sistema de traducción de contenidos para evitar duplicidad y conflictos.
+
+### Vista previa en Google AI Studio
+
+Si el entorno de Google AI Studio no permite ejecutar PHP o WordPress directamente, generar una vista previa funcional utilizando las tecnologías compatibles con su entorno.
+
+Sin embargo, esta vista previa debe compartir los mismos recursos visuales, componentes, contenidos y reglas de negocio con la versión destinada a WordPress.
+
+La vista previa no sustituye la entrega del tema y plugin.
+
+Generar también los archivos de producción para WordPress en carpetas independientes y proporcionar las instrucciones necesarias para instalarlos.
+
+No afirmar que los archivos son compatibles o instalables sin comprobar su estructura y requisitos.
+
+## 30. Panel administrativo de WordPress
+
+Integrar las opciones de DIGIVANTEC dentro del panel de administración de WordPress.
+
+Crear módulos para administrar:
+
+- Servicios.
+- Precios internos.
+- Alcances.
+- Variables de cotización.
+- Impuestos.
+- Tarifas adicionales autorizadas.
+- Solicitudes comerciales.
+- Prospectos.
+- Banners.
+- Imágenes de Salima.
+- Imágenes de Mango.
+- Recomendaciones.
+- Ventanas emergentes.
+- Frecuencia de aparición.
+- Newsletter.
+- Artículos.
+- Proyectos.
+- Eventos.
+- Promociones.
+- Datos de contacto.
+- Enlaces externos.
+- Configuración de DIGIVANTEC LAB.
+- Integraciones.
+- Configuración SEO.
+- Idiomas.
+
+Los precios deben poder actualizarse desde el administrador sin modificar el código.
+
+Aplicar permisos según el rol de cada usuario.
+
+Proteger la información de prospectos y clientes.
+
+No desarrollar un segundo sistema de administración innecesario fuera de WordPress.
+
+## 31. SEO y migración del sitio anterior
+
+Preparar una estrategia de migración desde:
+
+https://digivantec.com/
+
+Cuando exista acceso al sitio original:
+
+- Inventariar las páginas existentes.
+- Identificar URL indexadas.
+- Recuperar contenidos relevantes.
+- Conservar recursos autorizados.
+- Identificar páginas obsoletas.
+- Proponer redirecciones 301.
+- Preservar enlaces relevantes.
+
+Implementar:
+
+- Títulos SEO.
+- Metadescripciones.
+- Etiquetas canónicas.
+- Sitemap XML.
+- Robots.txt.
+- Open Graph.
+- Hreflang.
+- Datos estructurados apropiados.
+- Textos alternativos.
+- Enlazado interno.
+- URL descriptivas.
+- Jerarquía semántica.
+
+Preparar compatibilidad con plugins SEO de WordPress sin duplicar sus funciones.
+
+No generar datos estructurados de ofertas con precios internos del cotizador.
+
+No modificar el sitio actualmente publicado.
+
+Realizar el desarrollo en un entorno de pruebas.
+
+Evitar la indexación de páginas provisionales.
+
+Preparar un plan de respaldo y restauración antes de la migración.
+
+## 32. Analítica y seguimiento de conversiones
+
+Preparar la integración con:
+
+- Google Analytics 4.
+- Google Tag Manager.
+- Google Search Console.
+- Meta Pixel.
+- Conversiones de Google Ads.
+- CRM.
+
+Definir eventos para:
+
+- Selección de servicio.
+- Interacción con el recomendador.
+- Inicio de cotización.
+- Finalización de cotización.
+- Visualización de estimación.
+- Solicitud comercial.
+- Solicitud de cita.
+- Cita confirmada.
+- Clic en WhatsApp.
+- Clic hacia DIGIVANTEC LAB.
+- Suscripción al newsletter.
+- Registro en eventos.
+- Cambio de idioma.
+
+Preparar la medición coordinada entre digivantec.com y lab.digivantec.com.
+
+Aplicar configuraciones de privacidad y consentimiento según los mercados correspondientes.
+
+No enviar datos personales, respuestas confidenciales o información de clientes a plataformas publicitarias.
+
+No cargar rastreadores publicitarios antes del consentimiento cuando este sea necesario.
+
+## 33. Seguridad y privacidad
+
+Implementar prácticas seguras de desarrollo para WordPress.
+
+Incluir:
+
+- Validación del lado del servidor.
+- Sanitización de entradas.
+- Escapado de datos de salida.
+- Protección CSRF mediante nonces cuando corresponda.
+- Consultas seguras.
+- Permisos y capacidades de usuario.
+- Protección contra spam.
+- Limitación de solicitudes automatizadas.
+- Protección de formularios.
+- Gestión segura de credenciales.
+- Validación de webhooks.
+- Control de acceso a solicitudes comerciales.
+- Políticas configurables de conservación de datos.
+
+No exponer claves de API, contraseñas o información administrativa en JavaScript público.
+
+No incluir credenciales reales en el código fuente.
+
+Mantener la información de prospectos protegida y fuera de las páginas indexables.
+
+## 34. UX/UI, accesibilidad y rendimiento
+
+Aplicar diseño mobile first.
+
+Garantizar:
+
+- Navegación intuitiva.
+- Formularios progresivos.
+- Botones visibles.
+- Mensajes de error claros.
+- Indicadores de progreso.
+- Estados de carga.
+- Confirmaciones visibles.
+- Contraste adecuado.
+- Navegación mediante teclado.
+- Compatibilidad con lectores de pantalla.
+- WCAG 2.2 AA como objetivo.
+- Compatibilidad con dispositivos móviles.
+- Optimización de Core Web Vitals.
+- Imágenes WebP o AVIF cuando corresponda.
+- Carga diferida de imágenes secundarias.
+- Optimización de archivos CSS y JavaScript.
+- Estabilidad visual.
+- Animaciones ligeras.
+
+No comprometer la velocidad del sitio por incorporar imágenes de alta resolución o animaciones de los personajes.
+
+Evitar dependencias innecesarias y librerías excesivamente pesadas.
+
+## 35. Pie de página
+
+Incluir:
+
+- Logotipo original.
+- Descripción empresarial.
+- Servicios principales.
+- DIGIVANTEC LAB.
+- Proyectos.
+- DIGI INSIGHTS.
+- Eventos.
+- Contacto.
+- Redes sociales.
+- Newsletter.
+- Selector de idioma.
+- Aviso de privacidad.
+- Términos y condiciones.
+- Derechos reservados.
+
+Agregar una pequeña escena de Mango despidiéndose con el mensaje:
+
+ES: Las buenas estrategias no se improvisan.
+
+EN: Great strategies don't happen by accident.
+
+CTA final:
+
+Solicitar cotización personalizada.
+
+## 36. Entregables obligatorios
+
+Generar el proyecto completo, incluyendo:
+
+1. Vista previa funcional del sitio web.
+2. Diseño de escritorio.
+3. Diseño móvil.
+4. Sistema de diseño corporativo.
+5. Versión completa en español.
+6. Versión completa en inglés.
+7. Página de inicio.
+8. Carrusel de ocho banners.
+9. Siete páginas principales de servicios.
+10. Cotizadores específicos.
+11. Selector inteligente de necesidades.
+12. Componentes de Salima y Mango.
+13. Sistema de ventanas emergentes.
+14. Newsletter.
+15. Centro editorial DIGI INSIGHTS.
+16. Proyectos y casos de éxito.
+17. Sección de eventos.
+18. Página de contacto.
+19. Tema personalizado para WordPress.
+20. Plugin de funcionalidades comerciales.
+21. Panel administrativo.
+22. Archivos de traducción.
+23. Configuración para integración posterior de DIGIVANTEC LAB.
+24. Documentación técnica.
+25. Manual de instalación.
+26. Plan de migración.
+27. Checklist de pruebas.
+
+Preparar los siguientes archivos o sus carpetas fuente listas para empaquetarse:
+
+- digivantec-2027-theme.zip
+- digivantec-core-plugin.zip
+- Contenido inicial importable en WordPress.
+- README de instalación y configuración.
+- Documentación de integraciones.
+
+Si el entorno no permite generar directamente los archivos ZIP, entregar las carpetas completas y las instrucciones exactas para empaquetarlas.
+
+## 37. Criterios de aceptación
+
+Antes de considerar terminado el proyecto, verificar:
+
+- Todas las páginas tienen versiones en español e inglés.
+- El selector de idioma funciona correctamente.
+- No existen precios visibles fuera del cotizador.
+- Los precios internos coinciden exactamente con la tabla autorizada.
+- Los CTA comerciales utilizan Solicitar cotización personalizada o Request a Custom Quote.
+- Cada servicio comunica claramente a quién está dirigido.
+- Las diferencias entre marketing, ventas, consultoría y desarrollo tecnológico son evidentes.
+- Los cotizadores contienen preguntas específicas.
+- Los servicios sin tarifas autorizadas no muestran precios inventados.
+- El visitante conoce la estimación antes de solicitar una cita.
+- Mango mantiene su identidad visual.
+- Salima mantiene sus características físicas.
+- El logotipo original se conserva.
+- Los popups no interfieren con la navegación.
+- El newsletter funciona independientemente.
+- Los formularios incluyen validaciones y mensajes claros.
+- No existen enlaces rotos.
+- No existen pagos o citas simulados como operaciones reales.
+- No existen estadísticas ni testimonios inventados.
+- El sitio es administrable desde WordPress.
+- El tema y plugin cuentan con una estructura válida.
+- La integración con lab.digivantec.com puede activarse posteriormente.
+- El sitio actual permanece intacto durante el desarrollo.
+
+Identificar las funcionalidades que requieran credenciales, licencias, servicios externos o validación adicional.
+
+No presentar como completada una integración que no haya sido configurada y probada.
+
+## 38. Instrucción final de ejecución
+
+Comienza a desarrollar el nuevo sitio de DIGIVANTEC.
+
+No respondas únicamente con una propuesta conceptual, descripción, wireframe o lista de recomendaciones.
+
+Construye una primera versión visualmente completa, navegable y funcional.
+
+Prioriza la arquitectura compatible con WordPress, la identidad corporativa, la diferenciación comercial de los servicios y la experiencia de conversión.
+
+El resultado debe transmitir que DIGIVANTEC no vende publicidad ni tecnología de manera indiscriminada: comprende las necesidades de cada empresa y desarrolla las soluciones estratégicas necesarias para fortalecer su crecimiento.
+
+Conservar todos los requisitos de este documento como especificación principal del proyecto durante las futuras modificaciones.
