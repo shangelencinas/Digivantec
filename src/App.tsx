@@ -3,6 +3,7 @@ import { AppProvider, useApp } from './context/AppContext';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { QuoteEngine, QuoteEngineModal } from './components/QuoteEngine';
+import { MangoPopups } from './components/MangoPopups';
 import { WhatsAppWidget } from './components/WhatsAppWidget';
 import { HomePage } from './pages/HomePage';
 import { ServiceDetailPage } from './pages/ServiceDetailPage';
@@ -63,6 +64,7 @@ const AppShell: React.FC = () => {
       <main className="flex-1">{renderPage()}</main>
       <Footer />
       <QuoteEngineModal />
+      <MangoPopups />
       <WhatsAppWidget />
     </div>
   );

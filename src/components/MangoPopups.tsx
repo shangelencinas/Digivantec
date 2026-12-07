@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { NewsletterForm } from './NewsletterSection';
+import { assetUrl } from '../lib/assets';
 
 export const MangoPopups: React.FC = () => {
   const {
@@ -92,7 +93,7 @@ export const MangoPopups: React.FC = () => {
           <>
             <div className="flex items-center gap-4 pr-8">
               <img
-                src="/assets/mango/mango-consulting.png"
+                src={assetUrl('/assets/mango/mango-consulting.png')}
                 alt="Mango leyendo DIGI INSIGHTS"
                 className="w-16 h-16 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"
@@ -109,11 +110,7 @@ export const MangoPopups: React.FC = () => {
                 ? 'Receive curious insights, market trends, practical recommendations, promotions, and upcoming events.'
                 : 'Recibe datos curiosos, tendencias, recomendaciones, noticias relevantes, promociones y eventos que podrían interesarte.'}
             </p>
-            <NewsletterForm
-              source="smart_popup"
-              compact
-              onSuccess={() => setTimeout(() => dismissPopup('newsletter'), 1400)}
-            />
+            <NewsletterForm source="smart_popup" compact />
           </>
         )}
 
@@ -121,7 +118,7 @@ export const MangoPopups: React.FC = () => {
           <>
             <div className="flex items-center gap-4 pr-8">
               <img
-                src="/assets/mango/mango-thinking.png"
+                src={assetUrl('/assets/mango/mango-thinking.png')}
                 alt="Mango pensativo"
                 className="w-16 h-16 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"
@@ -168,7 +165,7 @@ export const MangoPopups: React.FC = () => {
           <>
             <div className="flex items-center gap-4 pr-8">
               <img
-                src="/assets/mango/mango-laptop.png"
+                src={assetUrl('/assets/mango/mango-laptop.png')}
                 alt="Mango con laptop"
                 className="w-16 h-16 rounded-lg object-cover border border-neutral-200 shrink-0"
                 referrerPolicy="no-referrer"
