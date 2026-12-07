@@ -54,7 +54,7 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-neutral-200">
+    <header className="fixed top-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur border-b border-neutral-200">
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 h-16 lg:h-[72px] flex items-center justify-between gap-4">
         {/* Zone 1: Official DIGIVANTEC Logo */}
         <a
