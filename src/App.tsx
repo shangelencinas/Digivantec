@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -19,6 +19,54 @@ import {
 
 const AppShell: React.FC = () => {
   const { route, lang } = useApp();
+  const shellRef = useRef<HTMLDivElement | null>(null);
+  const contentRef = useRef<HTMLDivElement | null>(null);
+  const isEmbedded = typeof window !== 'undefined' && window.self !== window.top;
+
+  useEffect(() => {
+    if (!isEmbedded) return;
+
+    let lastHeight = 0;
+    const headerEl = shellRef.current?.querySelector('header') ?? null;
+    const footerEl = shellRef.current?.querySelector('footer') ?? null;
+
+    const postHeight = () => {
+      const h1 = headerEl ? headerEl.getBoundingClientRect().height : 0;
+      const h2 = contentRef.current ? contentRef.current.getBoundingClientRect().height : 0;
+      const h3 = footerEl ? footerEl.getBoundingClientRect().height : 0;
+      const height = Math.ceil(h1 + h2 + h3);
+      if (height > 0 && height !== lastHeight) {
+        lastHeight = height;
+        window.parent.postMessage({ type: 'digivantec-resize', height }, '*');
+      }
+    };
+
+    postHeight();
+    const rafId = requestAnimationFrame(postHeight);
+
+    const observer =
+      typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => postHeight()) : null;
+    if (observer) {
+      if (headerEl) observer.observe(headerEl);
+      if (contentRef.current) observer.observe(contentRef.current);
+      if (footerEl) observer.observe(footerEl);
+    }
+
+    window.addEventListener('resize', postHeight);
+    window.addEventListener('load', postHeight);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      observer?.disconnect();
+      window.removeEventListener('resize', postHeight);
+      window.removeEventListener('load', postHeight);
+    };
+  }, [isEmbedded, route.key, route.serviceId, route.articleSlug, lang]);
+
+  useEffect(() => {
+    if (!isEmbedded) return;
+    window.parent.postMessage({ type: 'digivantec-scroll-top' }, '*');
+  }, [isEmbedded, route.key, route.serviceId, route.articleSlug]);
 
   const renderPage = () => {
     switch (route.key) {
@@ -59,9 +107,11 @@ const AppShell: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#111111]">
+    <div ref={shellRef} className="min-h-screen flex flex-col bg-white text-[#111111]">
       <Header />
-      <main className="flex-1">{renderPage()}</main>
+      <main className="flex-1">
+        <div ref={contentRef}>{renderPage()}</div>
+      </main>
       <Footer />
       <QuoteEngineModal />
       <MangoPopups />

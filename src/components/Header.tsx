@@ -187,8 +187,26 @@ export const Header: React.FC = () => {
           </a>
         </nav>
 
-        {/* Zone 3: ES | EN Switcher + Primary CTA + Mobile Toggle */}
+        {/* Zone 3: Primary CTA + Mobile Toggle + ES | EN Switcher */}
         <div className="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            onClick={() => openQuoteModal()}
+            className="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-xs font-semibold text-white bg-[#D6006D] hover:bg-[#A80055] rounded transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D6006D]"
+          >
+            {navLabels.cta}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setMobileOpen((o) => !o)}
+            aria-expanded={mobileOpen}
+            aria-label={mobileOpen ? (lang === 'en' ? 'Close menu' : 'Cerrar menú') : (lang === 'en' ? 'Open menu' : 'Abrir menú')}
+            className="xl:hidden p-2.5 text-[#111111] hover:text-[#D6006D] rounded border border-neutral-200 cursor-pointer"
+          >
+            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
+
           <div
             className="flex items-center border border-neutral-200 rounded text-xs font-semibold overflow-hidden"
             role="group"
@@ -216,24 +234,6 @@ export const Header: React.FC = () => {
               EN
             </button>
           </div>
-
-          <button
-            type="button"
-            onClick={() => openQuoteModal()}
-            className="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-xs font-semibold text-white bg-[#D6006D] hover:bg-[#A80055] rounded transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D6006D]"
-          >
-            {navLabels.cta}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setMobileOpen((o) => !o)}
-            aria-expanded={mobileOpen}
-            aria-label={mobileOpen ? (lang === 'en' ? 'Close menu' : 'Cerrar menú') : (lang === 'en' ? 'Open menu' : 'Abrir menú')}
-            className="xl:hidden p-2.5 text-[#111111] hover:text-[#D6006D] rounded border border-neutral-200 cursor-pointer"
-          >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
       </div>
 
