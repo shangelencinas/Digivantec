@@ -13,7 +13,7 @@ const INQUIRY_INTENTS = [
 ];
 
 export const WhatsAppWidget: React.FC = () => {
-  const { lang, config, route, navigate, openQuoteModal, trackEvent } = useApp();
+  const { lang, config, route, navigate, openQuoteModal, trackEvent, parentViewport } = useApp();
   const [open, setOpen] = useState(false);
 
   const currentServiceName =
@@ -42,7 +42,14 @@ export const WhatsAppWidget: React.FC = () => {
   };
 
   return (
-    <div className="fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-40">
+    <div
+      style={parentViewport ? { bottom: `${parentViewport.bottomInset + 16}px` } : undefined}
+      className={
+        parentViewport
+          ? 'fixed right-3 sm:right-4 z-40'
+          : 'fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-40'
+      }
+    >
       {open && (
         <div
           role="dialog"

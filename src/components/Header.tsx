@@ -6,7 +6,7 @@ import { buildPath } from '../lib/routes';
 import { assetUrl } from '../lib/assets';
 
 export const Header: React.FC = () => {
-  const { lang, route, navigate, toggleLanguage, openQuoteModal } = useApp();
+  const { lang, route, navigate, toggleLanguage, openQuoteModal, parentViewport } = useApp();
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -54,7 +54,16 @@ export const Header: React.FC = () => {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur border-b border-neutral-200">
+    <header
+      style={
+        parentViewport
+          ? { transform: `translate3d(0, ${parentViewport.offsetTop}px, 0)` }
+          : undefined
+      }
+      className={`${
+        parentViewport ? 'absolute will-change-transform' : 'fixed'
+      } top-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur border-b border-neutral-200`}
+    >
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 h-16 lg:h-[72px] flex items-center justify-between gap-4">
         {/* Zone 1: Official DIGIVANTEC Logo */}
         <a

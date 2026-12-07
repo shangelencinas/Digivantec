@@ -26,11 +26,18 @@ export interface QuoteDraft {
   stage: number;
 }
 
+export interface ParentViewportState {
+  offsetTop: number;
+  bottomInset: number;
+  visibleHeight: number;
+}
+
 interface AppContextValue {
   route: ParsedRoute;
   lang: Language;
   config: PublicSiteConfig;
   utm: Record<string, string>;
+  parentViewport: ParentViewportState | null;
   navigate: (key: RouteKey, params?: { serviceId?: ServiceId; articleSlug?: string }, hash?: string) => void;
   toggleLanguage: (nextLang: Language) => void;
   quoteModalOpen: boolean;
@@ -93,8 +100,33 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     'none' | 'orientation' | 'pending_quote' | 'recommendation' | 'newsletter'
   >('none');
   const [dismissedPopups, setDismissedPopups] = useState<Set<string>>(new Set());
+  const [parentViewport, setParentViewport] = useState<ParentViewportState | null>(null);
 
   const lang = route.lang;
+
+  useEffect(() => {
+    const onParentMessage = (event: MessageEvent) => {
+      if (!event.data || typeof event.data !== 'object') return;
+      if (event.data.type === 'digivantec-parent-viewport') {
+        const offsetTop = Math.max(0, Number(event.data.offsetTop) || 0);
+        const bottomInset = Math.max(0, Number(event.data.bottomInset) || 0);
+        const visibleHeight = Math.max(200, Number(event.data.visibleHeight) || window.innerHeight);
+        setParentViewport((prev) => {
+          if (
+            prev &&
+            prev.offsetTop === offsetTop &&
+            prev.bottomInset === bottomInset &&
+            prev.visibleHeight === visibleHeight
+          ) {
+            return prev;
+          }
+          return { offsetTop, bottomInset, visibleHeight };
+        });
+      }
+    };
+    window.addEventListener('message', onParentMessage);
+    return () => window.removeEventListener('message', onParentMessage);
+  }, []);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -226,6 +258,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         lang,
         config,
         utm,
+        parentViewport,
         navigate,
         toggleLanguage,
         quoteModalOpen,

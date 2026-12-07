@@ -107,7 +107,7 @@ const AppShell: React.FC = () => {
   };
 
   return (
-    <div ref={shellRef} className="min-h-screen flex flex-col bg-white text-[#111111] pt-16 lg:pt-[72px]">
+    <div ref={shellRef} className="relative min-h-screen flex flex-col bg-white text-[#111111] pt-16 lg:pt-[72px]">
       <Header />
       <main className="flex-1">
         <div ref={contentRef}>{renderPage()}</div>

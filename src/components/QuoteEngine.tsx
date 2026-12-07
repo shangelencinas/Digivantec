@@ -1110,7 +1110,7 @@ export const QuoteEngine: React.FC<QuoteEngineProps> = ({ isModal = false, initi
 };
 
 export const QuoteEngineModal: React.FC = () => {
-  const { quoteModalOpen, closeQuoteModal, lang } = useApp();
+  const { quoteModalOpen, closeQuoteModal, lang, parentViewport } = useApp();
 
   useEffect(() => {
     if (!quoteModalOpen) return;
@@ -1128,6 +1128,7 @@ export const QuoteEngineModal: React.FC = () => {
       role="dialog"
       aria-modal="true"
       aria-label={lang === 'en' ? 'Custom Quote Engine' : 'Cotizador personalizado DIGIVANTEC'}
+      style={parentViewport ? { paddingTop: `${parentViewport.offsetTop + 24}px` } : undefined}
       className="fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex items-start justify-center p-4 sm:p-6 overflow-y-auto"
     >
       <div className="w-full max-w-3xl my-6">

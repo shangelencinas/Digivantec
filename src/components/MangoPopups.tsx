@@ -16,6 +16,7 @@ export const MangoPopups: React.FC = () => {
     setActivePopup,
     dismissedPopups,
     dismissPopup,
+    parentViewport,
   } = useApp();
 
   // Trigger newsletter popup only after meaningful dwell (45s) or 60% scroll on insights
@@ -77,7 +78,10 @@ export const MangoPopups: React.FC = () => {
     <div
       role="dialog"
       aria-modal="true"
-      className="fixed inset-0 z-50 bg-black/45 flex items-center justify-center p-4"
+      style={parentViewport ? { paddingTop: `${parentViewport.offsetTop + 32}px` } : undefined}
+      className={`fixed inset-0 z-50 bg-black/45 flex ${
+        parentViewport ? 'items-start' : 'items-center'
+      } justify-center p-4`}
     >
       <div className="bg-white border border-neutral-200 rounded-lg max-w-lg w-full p-6 sm:p-8 relative shadow-xl space-y-5">
         <button
